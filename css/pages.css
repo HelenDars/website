@@ -89,4 +89,4 @@ section.pageSection{padding:26px 0 !important; border-top:0}
   section.pageSection{padding:20px 0 !important}
 }
 .wrap.prose > *{max-width:78ch}
-.prose li .caseMore{margin-top:0}
+.prose li .caseMore{margin-top:0; display:inline}
