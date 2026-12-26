@@ -1,0 +1,58 @@
+/* course landing: mobile first */
+body.kurs{padding-bottom:84px}
+.kurs section{border-top:0}
+.kHero{padding:28px 0 10px !important}
+.kHeroGrid{display:grid; grid-template-columns:1fr; gap:22px; align-items:center}
+.kEyebrow{margin:0 0 14px; color:var(--accent); font-size:14px; font-weight:600}
+.kHero h1{font-size:30px; line-height:1.15; margin:0 0 10px}
+.kH1b{font-size:20px; line-height:1.35; margin:0 0 16px; color:var(--text)}
+.kLead{font-size:17px; line-height:1.6; color:var(--muted); margin:0 0 20px}
+.kCta{display:flex; flex-direction:column; gap:10px}
+.kCta .btn,.kBig{width:100%; text-align:center; justify-content:center; padding:14px 18px; font-size:16px}
+.kNote{font-size:13px; color:var(--muted2)}
+.kPhoto{overflow:hidden; border-radius:22px; max-height:380px}
+.kPhoto img{width:100%; height:100%; object-fit:cover; object-position:50% 22%}
+.kSec{padding:26px 0 !important}
+.kSec .prose h2{font-size:26px}
+.kCase{padding:20px; margin-top:16px}
+.kCase p{margin:0 0 16px; color:var(--muted); line-height:1.65}
+.kNums{display:grid; grid-template-columns:1fr; gap:12px}
+.kNums div{padding:14px 16px; border-radius:14px; background:rgba(120,215,255,.08); border:1px solid rgba(120,215,255,.22)}
+.kNums b{display:block; font-size:24px; margin-bottom:4px}
+.kNums span{color:var(--muted); font-size:14px}
+.kProgram{display:grid; grid-template-columns:1fr; gap:14px; margin-top:16px}
+.kMeet{padding:18px; position:relative}
+.kN{width:34px; height:34px; border-radius:12px; display:grid; place-items:center; font-weight:700; background:linear-gradient(135deg,rgba(120,215,255,.95),rgba(123,255,204,.85)); color:#0b1220; margin-bottom:12px}
+.kMeet h3{margin:0 0 8px; font-size:19px}
+.kMeet p{margin:0 0 10px; color:var(--muted); line-height:1.6}
+.kGet{font-size:14px; padding-top:10px; border-top:1px solid var(--stroke)}
+.kGet b{color:var(--text)}
+.kGift{padding:16px 18px; margin-top:14px; color:var(--muted); line-height:1.6; border-color:rgba(198,163,91,.35)}
+.kGift b{color:var(--text)}
+.kWho{margin-top:16px; line-height:1.6}
+.kPrice{padding:22px}
+.kList{padding-left:20px; color:var(--muted); line-height:1.6; margin:18px 0}
+.kPriceVal{font-size:26px !important; font-weight:700; margin:10px 0 4px !important; color:var(--text) !important}
+.kPrice .kNote{display:block; margin-top:10px}
+.kContact{padding:18px; display:flex; flex-direction:column; gap:6px}
+.kContact span{color:var(--muted)}
+.kContact a{color:var(--accent)}
+.kSticky{position:fixed; left:0; right:0; bottom:0; padding:10px 16px calc(10px + env(safe-area-inset-bottom)); background:rgba(7,11,18,.92); backdrop-filter:blur(10px); border-top:1px solid var(--stroke); z-index:50}
+.kSticky .btn{width:100%; justify-content:center; text-align:center; padding:13px}
+.kurs .topbar nav{display:none}
+@media (min-width:860px){
+  body.kurs{padding-bottom:0}
+  .kSticky{display:none}
+  .kurs .topbar nav{display:flex}
+  .kHero{padding:56px 0 20px !important}
+  .kHeroGrid{grid-template-columns:1.35fr 1fr; gap:36px}
+  .kHero h1{font-size:44px}
+  .kH1b{font-size:24px}
+  .kCta{flex-direction:row; align-items:center; gap:16px}
+  .kCta .btn{width:auto}
+  .kPhoto{max-height:560px}
+  .kNums{grid-template-columns:1fr 1fr}
+  .kProgram{grid-template-columns:1fr 1fr}
+  .kBig{width:auto}
+  .kSec{padding:34px 0 !important}
+}
