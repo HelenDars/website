@@ -135,7 +135,9 @@ input[type=range]{width:100%;margin:16px 0 4px;accent-color:var(--ink);height:28
 .expired .timer,.expired .st,.expired .old{display:none}
 footer{background:var(--navy);color:var(--mutedD);font-size:13px;padding:22px 0 30px;border-top:1px solid rgba(255,255,255,.08)}
 footer a{color:#fff}
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(11,16,34,0),rgba(11,16,34,.9) 35%)}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:8px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(11,16,34,.97);border-top:1px solid rgba(255,255,255,.1)}
+.roles{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.roles li{background:var(--light);border:1.5px solid var(--yellow);border-radius:999px;padding:7px 14px;font-weight:600;font-size:15px}
 .sticky .btn{max-width:520px;margin:0 auto}
 @media (min-width:860px){
   body{padding-bottom:90px}
@@ -310,7 +312,8 @@ footer a{color:#fff}
 <img src="/img/elena-dars.webp" width="800" height="1200" alt="Елена Дарс — автор курса" loading="lazy" decoding="async">
 <div>
 <h2>Автор курса — Елена Дарс</h2>
-<p>С 2012 года работает над чистой прибылью компаний и заводов. Делает финансовые модели для производств: сахар, базальт, бетон, ЖБИ. Работала с банками, госинститутами и инвесторами из стран Залива, Турции и Германии.</p>
+<p>С 2012 года работает над чистой прибылью компаний и заводов.</p>
+<ul class="roles"><li>Ментор ICF EBRD</li><li>Архитектор инвестиционных проектов</li><li>Финансист для малого и среднего бизнеса</li><li>Антикризисный менеджер</li></ul>
 <div class="stats">
 <div class="stat"><b>×12</b><span>прибыль пекарни: 400 тыс. → 5 млн ₸ в месяц</span></div>
 <div class="stat"><b>+40% за месяц</b><span>чистая прибыль клиентки: 5 → 7 млн ₸</span></div>
