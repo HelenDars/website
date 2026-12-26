@@ -121,6 +121,18 @@ input[type=range]{width:100%;margin:16px 0 4px;accent-color:var(--ink);height:28
 .final{text-align:center;padding:70px 0}
 .final h2{font-size:34px;max-width:16ch;margin:0 auto}
 .final .btn{margin:28px auto 0;max-width:420px}
+.timer{margin-top:16px}
+.timer .t{font-size:14px;color:var(--mutedD)}
+.plates{display:flex;gap:8px;margin:8px 0}
+.plates div{background:var(--yellow);color:var(--ink);border-radius:12px;min-width:64px;padding:8px 6px;text-align:center}
+.plates b{display:block;font-size:28px;font-weight:800;line-height:1}
+.plates span{display:block;font-size:12px;margin-top:4px}
+.priceCard .timer .t{color:var(--muted)}
+.js-price{white-space:nowrap}
+.old{display:block;white-space:nowrap;text-decoration:line-through;color:var(--muted);font-size:20px;font-weight:600;margin-top:6px;letter-spacing:0}
+.sticky .st{text-align:center;color:#fff;font-size:13px;margin-bottom:6px}
+.sticky .st b{color:var(--yellow);font-variant-numeric:tabular-nums}
+.expired .timer,.expired .st,.expired .old{display:none}
 footer{background:var(--navy);color:var(--mutedD);font-size:13px;padding:22px 0 30px;border-top:1px solid rgba(255,255,255,.08)}
 footer a{color:#fff}
 .sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(11,16,34,0),rgba(11,16,34,.9) 35%)}
@@ -191,7 +203,8 @@ footer a{color:#fff}
 <div>
 <h1>Как <span class="hl">зарабатывать</span>, помогая бизнесу с ИИ</h1>
 <p class="sub">Освойте профессию внешнего директора по развитию. Вы находите, где владелец теряет деньги, и каждую неделю ведёте его к прибыли.</p>
-<a class="btn js-wa" href="https://api.whatsapp.com/send?phone=77022681777&amp;text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D1%80%D1%81" target="_blank" rel="noopener">Получить доступ за 39 000 ₸</a>
+<a class="btn js-wa" href="https://api.whatsapp.com/send?phone=77022681777&amp;text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D1%80%D1%81%20%D0%B7%D0%B0%2039%20000%20%E2%82%B8" target="_blank" rel="noopener"><span>Получить доступ за <span class="js-price">39 000 ₸</span></span></a>
+<div class="timer"><div class="t">Ваша цена 39 000 ₸ действует ещё</div><div class="plates" aria-live="off"><div><b class="js-h">06</b><span>ч</span></div><div><b class="js-m">00</b><span>мин</span></div><div><b class="js-s">00</b><span>сек</span></div></div><div class="t">потом — 64 000 ₸</div></div>
 <p class="heroNote">Курс в записи · 6 шагов · программировать не нужно</p>
 </div>
 <div class="video" aria-label="Видео о курсе появится здесь">
@@ -319,9 +332,10 @@ footer a{color:#fff}
 </ul>
 </div>
 <div class="priceCard">
-<div class="p">39 000 ₸</div>
+<div class="p"><span class="js-price">39 000 ₸</span><span class="old">64 000 ₸</span></div>
+<div class="timer"><div class="t">Ваша цена 39 000 ₸ действует ещё</div><div class="plates" aria-live="off"><div><b class="js-h">06</b><span>ч</span></div><div><b class="js-m">00</b><span>мин</span></div><div><b class="js-s">00</b><span>сек</span></div></div><div class="t">потом — 64 000 ₸</div></div>
 <p>Одна оплата — доступ ко всему курсу.</p>
-<a class="btn js-wa" href="https://api.whatsapp.com/send?phone=77022681777&amp;text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D1%80%D1%81" target="_blank" rel="noopener">Получить доступ к курсу</a>
+<a class="btn js-wa" href="https://api.whatsapp.com/send?phone=77022681777&amp;text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D1%80%D1%81%20%D0%B7%D0%B0%2039%20000%20%E2%82%B8" target="_blank" rel="noopener">Получить доступ к курсу</a>
 <small>Откроется WhatsApp с готовым сообщением — останется нажать «Отправить». Вопросы — там же: +7 702 268 17 77.</small>
 </div>
 </div>
@@ -331,7 +345,7 @@ footer a{color:#fff}
 <section class="dark final">
 <div class="w">
 <h2>Первый клиент начинается <span class="yt">с первого урока</span></h2>
-<a class="btn js-wa" href="https://api.whatsapp.com/send?phone=77022681777&amp;text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D1%80%D1%81" target="_blank" rel="noopener">Получить доступ за 39 000 ₸</a>
+<a class="btn js-wa" href="https://api.whatsapp.com/send?phone=77022681777&amp;text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D1%80%D1%81%20%D0%B7%D0%B0%2039%20000%20%E2%82%B8" target="_blank" rel="noopener"><span>Получить доступ за <span class="js-price">39 000 ₸</span></span></a>
 </div>
 </section>
 
@@ -341,12 +355,38 @@ footer a{color:#fff}
 <div class="w">© <span id="year">2026</span> Елена Дарс · <a href="/">helendars.kz</a> · WhatsApp +7 702 268 17 77</div>
 </footer>
 
-<div class="sticky"><a class="btn js-wa" href="https://api.whatsapp.com/send?phone=77022681777&amp;text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D1%80%D1%81" target="_blank" rel="noopener">Получить доступ за 39 000 ₸</a></div>
+<div class="sticky"><div class="st">Ваша цена 39 000 ₸ ещё <b class="js-hms">06:00:00</b></div><a class="btn js-wa" href="https://api.whatsapp.com/send?phone=77022681777&amp;text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D1%80%D1%81%20%D0%B7%D0%B0%2039%20000%20%E2%82%B8" target="_blank" rel="noopener"><span>Получить доступ за <span class="js-price">39 000 ₸</span></span></a></div>
 
 <script>
 {
-  const WA = "https://api.whatsapp.com/send?phone=77022681777&text=" + encodeURIComponent("Хочу курс");
-  document.querySelectorAll(".js-wa").forEach(a => { a.href = WA; a.target = "_blank"; a.rel = "noopener"; });
+  // personal 6-hour price timer, kept in this browser (Елена 27.12)
+  const KEY = "kursPriceDeadline", SPAN = 6 * 3600 * 1000;
+  let end = 0;
+  try { end = +localStorage.getItem(KEY) || 0; if (!end) { end = Date.now() + SPAN; localStorage.setItem(KEY, String(end)); } }
+  catch (e) { end = Date.now() + SPAN; }
+  const setWa = price => {
+    const href = "https://api.whatsapp.com/send?phone=77022681777&text=" + encodeURIComponent("Хочу курс за " + price);
+    document.querySelectorAll(".js-wa").forEach(a => { a.href = href; a.target = "_blank"; a.rel = "noopener"; });
+  };
+  const two = n => String(n).padStart(2, "0");
+  const tick = () => {
+    const left = end - Date.now();
+    if (left <= 0) {
+      document.body.classList.add("expired");
+      document.querySelectorAll(".js-price").forEach(s => { s.textContent = "64 000 ₸"; });
+      setWa("64 000 ₸");
+      clearInterval(timerId);
+      return;
+    }
+    const t = Math.floor(left / 1000), hh = two(Math.floor(t / 3600)), mm = two(Math.floor(t % 3600 / 60)), ss = two(t % 60);
+    document.querySelectorAll(".js-h").forEach(e => { e.textContent = hh; });
+    document.querySelectorAll(".js-m").forEach(e => { e.textContent = mm; });
+    document.querySelectorAll(".js-s").forEach(e => { e.textContent = ss; });
+    document.querySelectorAll(".js-hms").forEach(e => { e.textContent = hh + ":" + mm + ":" + ss; });
+  };
+  setWa("39 000 ₸");
+  const timerId = setInterval(tick, 1000);
+  tick();
   const y = document.getElementById("year"); if (y) y.textContent = new Date().getFullYear();
 
   const fmt = n => n.toLocaleString("ru-RU").replace(/\u00a0/g, " ") + " ₸";
