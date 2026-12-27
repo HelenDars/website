@@ -166,6 +166,23 @@ input[type=range]{width:100%;margin:16px 0 4px;accent-color:var(--ink);height:28
 .vbox video{width:100%;height:100%;border-radius:18px;background:#000}
 .vclose{position:absolute;top:-6px;right:-6px;transform:translateY(-100%);width:44px;height:44px;border-radius:50%;border:0;background:var(--yellow);color:var(--ink);font-size:28px;line-height:1;cursor:pointer}
 @media (max-width:600px){.vclose{top:10px;right:10px;transform:none}}
+.player{position:relative;margin-top:22px;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#fffaf0;border:2px solid var(--yellow);box-shadow:0 10px 40px rgba(13,18,34,.08)}
+.player video{position:absolute;inset:0;width:100%;height:100%;background:#000}
+.pholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:12px;padding:24px;background:radial-gradient(60% 80% at 70% 40%,rgba(255,210,63,.35),transparent 70%),#fffaf0}
+.pholder .lword{font-size:26px}
+.psoon{color:var(--muted);font-size:15px}
+.pnow{margin-top:12px;font-weight:700}
+.llist{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+.lrow{width:100%;display:grid;grid-template-columns:36px 1fr auto;gap:12px;align-items:center;text-align:left;background:#fff;border:1.5px solid #e3e5ec;border-radius:14px;padding:12px 14px;font:inherit;color:var(--ink);cursor:pointer;min-height:56px}
+.lrow[aria-current="true"]{border-color:var(--yellow);box-shadow:0 0 0 2px var(--yellow) inset}
+.ln{width:32px;height:32px;border-radius:10px;background:var(--yellow);display:grid;place-items:center;font-weight:800}
+.lt{font-weight:600;line-height:1.3}
+.ls{font-size:13px;color:var(--muted)}
+.full{margin-top:22px;background:var(--navy);color:#fff;border-radius:20px;padding:22px}
+.full h3{font-size:22px}
+.full ul{padding-left:20px;margin:12px 0 18px;color:var(--mutedD)}
+.full li{margin:6px 0}
+@media (min-width:860px){.player{max-width:900px}.llist,.pnow,.full{max-width:900px}.full .btn{display:inline-flex}}
 footer{background:var(--navy);color:var(--mutedD);font-size:13px;padding:22px 0 30px;border-top:1px solid rgba(255,255,255,.08)}
 footer a{color:#fff}
 .sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:8px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(11,16,34,.97);border-top:1px solid rgba(255,255,255,.1)}
@@ -249,36 +266,32 @@ footer a{color:#fff}
 </div>
 </section>
 
-<!-- 1b. Уроки -->
+<!-- 1b. Уроки: плеер 16:9 в блоке страницы -->
 <section class="light lessons" id="lessons">
 <div class="w">
-<div class="lhead"><h2>Уроки курса</h2><div class="lnav"><button type="button" class="lprev" aria-label="Предыдущий урок">←</button><button type="button" class="lnext" aria-label="Следующий урок">→</button></div></div>
-<p class="sub">6 коротких видео — по минуте. Видео появятся здесь в ближайшие дни.</p>
-<div class="ltrack" tabindex="0" aria-label="Уроки курса, листаются вбок">
-<article class="lesson">
-<div class="lcover ph"><span class="lword">Двадцать советов</span><span class="lsoon">Скоро</span></div>
-<div class="lmeta"><span class="lnum">Урок 1</span><h3>Двадцать советов: кто такой внешний директор по развитию</h3></div>
-</article>
-<article class="lesson">
-<div class="lcover ph"><span class="lword">Ваш опыт</span><span class="lsoon">Скоро</span></div>
-<div class="lmeta"><span class="lnum">Урок 2</span><h3>Вам 40 или 50? Ваш опыт теперь стоит денег</h3></div>
-</article>
-<article class="lesson">
-<div class="lcover ph"><span class="lword">Один лист</span><span class="lsoon">Скоро</span></div>
-<div class="lmeta"><span class="lnum">Урок 3</span><h3>Один лист: что сказать на первой встрече</h3></div>
-</article>
-<article class="lesson">
-<div class="lcover ph"><span class="lword">Каждый месяц</span><span class="lsoon">Скоро</span></div>
-<div class="lmeta"><span class="lnum">Урок 4</span><h3>Почему владелец платит каждый месяц</h3></div>
-</article>
-<article class="lesson">
-<div class="lcover ph"><span class="lword">Без продаж</span><span class="lsoon">Скоро</span></div>
-<div class="lmeta"><span class="lnum">Урок 5</span><h3>Как найти клиентов, не продавая себя</h3></div>
-</article>
-<article class="lesson">
-<div class="lcover ph"><span class="lword">ИИ и вы</span><span class="lsoon">Скоро</span></div>
-<div class="lmeta"><span class="lnum">Урок 6</span><h3>ИИ есть и у владельца. Зачем ему вы?</h3></div>
-</article>
+<h2>Уроки курса</h2>
+<p class="sub">6 коротких уроков можно посмотреть прямо здесь, на странице.</p>
+<div class="player">
+<video id="lplayer" controls playsinline preload="none" hidden></video>
+<div class="pholder" id="pholder"><span class="lword" id="pword">Урок 1</span><span class="psoon">Видео скоро появится</span></div>
+</div>
+<p class="pnow" id="pnow">Урок 1 · Двадцать советов: кто такой внешний директор по развитию</p>
+<ol class="llist">
+<li><button type="button" class="lrow" data-i="0"><span class="ln">1</span><span class="lt">Двадцать советов: кто такой внешний директор по развитию</span><span class="ls">скоро</span></button></li>
+<li><button type="button" class="lrow" data-i="1"><span class="ln">2</span><span class="lt">Вам 40 или 50? Ваш опыт теперь стоит денег</span><span class="ls">скоро</span></button></li>
+<li><button type="button" class="lrow" data-i="2"><span class="ln">3</span><span class="lt">Один лист: что сказать на первой встрече</span><span class="ls">скоро</span></button></li>
+<li><button type="button" class="lrow" data-i="3"><span class="ln">4</span><span class="lt">Почему владелец платит каждый месяц</span><span class="ls">скоро</span></button></li>
+<li><button type="button" class="lrow" data-i="4"><span class="ln">5</span><span class="lt">Как найти клиентов, не продавая себя</span><span class="ls">скоро</span></button></li>
+<li><button type="button" class="lrow" data-i="5"><span class="ln">6</span><span class="lt">ИИ есть и у владельца. Зачем ему вы?</span><span class="ls">скоро</span></button></li>
+</ol>
+<div class="full">
+<h3>В полном курсе</h3>
+<ul>
+<li>6 шагов профессии: от «за что мне заплатят» до работы с несколькими клиентами</li>
+<li>Готовые материалы: таблица денег бизнеса, «Карта потерь», тексты сообщений владельцу</li>
+<li>3 ИИ-помощника: проверка цифр, отчёт владельцу, подготовка к встрече</li>
+</ul>
+<a class="btn js-wa" href="#price"><span>Получить доступ за <span class="js-price">39 000 ₸</span></span></a>
 </div>
 </div>
 </section>
@@ -470,6 +483,24 @@ footer a{color:#fff}
   modal.addEventListener("click", e => { if (e.target === modal) closeV(); });
   modal.querySelector(".vclose").addEventListener("click", closeV);
   document.addEventListener("keydown", e => { if (e.key === "Escape" && !modal.hidden) closeV(); });
+
+  // lessons: inline 16:9 player; set src when a lesson video is ready
+  const LESSONS = [
+    {src: ""}, {src: ""}, {src: ""}, {src: ""}, {src: ""}, {src: ""}
+  ];
+  const lp = document.getElementById("lplayer"), ph = document.getElementById("pholder");
+  const rowsL = document.querySelectorAll(".lrow");
+  const pick = (i, play) => {
+    rowsL.forEach(r => r.setAttribute("aria-current", +r.dataset.i === i ? "true" : "false"));
+    document.getElementById("pnow").textContent = "Урок " + (i + 1) + " · " + rowsL[i].querySelector(".lt").textContent;
+    document.getElementById("pword").textContent = "Урок " + (i + 1);
+    const src = LESSONS[i].src;
+    if (src) { lp.hidden = false; ph.hidden = true; if (lp.getAttribute("src") !== src) lp.src = src; if (play) lp.play().catch(() => {}); }
+    else { lp.pause(); lp.hidden = true; ph.hidden = false; }
+  };
+  rowsL.forEach(r => r.addEventListener("click", () => pick(+r.dataset.i, true)));
+  LESSONS.forEach((l, i) => { if (l.src) rowsL[i].querySelector(".ls").textContent = ""; });
+  if (rowsL.length) pick(0, false);
 
   // lessons carousel
   const track = document.querySelector(".ltrack");
