@@ -242,6 +242,11 @@ footer a{color:#fff}
    "description": "25 лет в строительном бизнесе. С 2012 года работает над чистой прибылью компаний и заводов. Ментор ICF EBRD, финансист для малого и среднего бизнеса, антикризисный менеджер.",
    "sameAs": ["https://www.instagram.com/helen.dars.group/", "https://www.tiktok.com/@helen.dars", "https://t.me/Helen_Dars"]
   },
+  {"@type": "VideoObject", "name": "Урок 2. Вам 40 или 50? Ваш опыт теперь стоит денег", "description": "Урок 2 курса «Внешний директор по развитию» Елены Дарс: Вам 40 или 50? Ваш опыт теперь стоит денег.", "thumbnailUrl": "https://helendars.kz/video/urok2.jpg", "contentUrl": "https://helendars.kz/video/urok2.mp4", "uploadDate": "2026-12-27", "duration": "PT1M8S", "inLanguage": "ru"},
+  {"@type": "VideoObject", "name": "Урок 3. Один лист: что сказать на первой встрече", "description": "Урок 3 курса «Внешний директор по развитию» Елены Дарс: Один лист: что сказать на первой встрече.", "thumbnailUrl": "https://helendars.kz/video/urok3.jpg", "contentUrl": "https://helendars.kz/video/urok3.mp4", "uploadDate": "2026-12-27", "duration": "PT0M58S", "inLanguage": "ru"},
+  {"@type": "VideoObject", "name": "Урок 4. Почему владелец платит каждый месяц", "description": "Урок 4 курса «Внешний директор по развитию» Елены Дарс: Почему владелец платит каждый месяц.", "thumbnailUrl": "https://helendars.kz/video/urok4.jpg", "contentUrl": "https://helendars.kz/video/urok4.mp4", "uploadDate": "2026-12-27", "duration": "PT0M51S", "inLanguage": "ru"},
+  {"@type": "VideoObject", "name": "Урок 5. Как найти клиентов, не продавая себя", "description": "Урок 5 курса «Внешний директор по развитию» Елены Дарс: Как найти клиентов, не продавая себя.", "thumbnailUrl": "https://helendars.kz/video/urok5.jpg", "contentUrl": "https://helendars.kz/video/urok5.mp4", "uploadDate": "2026-12-27", "duration": "PT0M58S", "inLanguage": "ru"},
+  {"@type": "VideoObject", "name": "Урок 6. ИИ есть и у владельца. Зачем ему вы?", "description": "Урок 6 курса «Внешний директор по развитию» Елены Дарс: ИИ есть и у владельца. Зачем ему вы?.", "thumbnailUrl": "https://helendars.kz/video/urok6.jpg", "contentUrl": "https://helendars.kz/video/urok6.mp4", "uploadDate": "2026-12-27", "duration": "PT0M53S", "inLanguage": "ru"},
   {
    "@type": "FAQPage",
    "mainEntity": [
@@ -509,7 +514,12 @@ footer a{color:#fff}
 
   // lessons: inline 16:9 player; set src when a lesson video is ready
   const LESSONS = [
-    {src: "/video/urok1.mp4", poster: "/video/urok1.jpg"}, {src: ""}, {src: ""}, {src: ""}, {src: ""}, {src: ""}
+    {src: "/video/urok1.mp4", poster: "/video/urok1.jpg"},
+    {src: "/video/urok2.mp4", poster: "/video/urok2.jpg", dur: "1:08"},
+    {src: "/video/urok3.mp4", poster: "/video/urok3.jpg", dur: "0:58"},
+    {src: "/video/urok4.mp4", poster: "/video/urok4.jpg", dur: "0:51"},
+    {src: "/video/urok5.mp4", poster: "/video/urok5.jpg", dur: "0:58"},
+    {src: "/video/urok6.mp4", poster: "/video/urok6.jpg", dur: "0:53"}
   ];
   const lp = document.getElementById("lplayer"), ph = document.getElementById("pholder");
   const rowsL = document.querySelectorAll(".lrow");
@@ -522,7 +532,7 @@ footer a{color:#fff}
     else { lp.pause(); lp.hidden = true; ph.hidden = false; }
   };
   rowsL.forEach(r => r.addEventListener("click", () => pick(+r.dataset.i, true)));
-  LESSONS.forEach((l, i) => { if (l.src) rowsL[i].querySelector(".ls").textContent = ""; });
+  LESSONS.forEach((l, i) => { if (l.src) rowsL[i].querySelector(".ls").textContent = l.dur || ""; });
   if (rowsL.length) pick(0, false);
 
   // lessons carousel
