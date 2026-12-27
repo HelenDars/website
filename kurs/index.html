@@ -171,6 +171,7 @@ input[type=range]{width:100%;margin:16px 0 4px;accent-color:var(--ink);height:28
 .pholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:12px;padding:24px;background:radial-gradient(60% 80% at 70% 40%,rgba(255,210,63,.35),transparent 70%),#fffaf0}
 .pholder .lword{font-size:26px}
 .psoon{color:var(--muted);font-size:15px}
+.pholder[hidden],.player video[hidden]{display:none}
 .pnow{margin-top:12px;font-weight:700}
 .llist{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
 .lrow{width:100%;display:grid;grid-template-columns:36px 1fr auto;gap:12px;align-items:center;text-align:left;background:#fff;border:1.5px solid #e3e5ec;border-radius:14px;padding:12px 14px;font:inherit;color:var(--ink);cursor:pointer;min-height:56px}
@@ -486,7 +487,7 @@ footer a{color:#fff}
 
   // lessons: inline 16:9 player; set src when a lesson video is ready
   const LESSONS = [
-    {src: ""}, {src: ""}, {src: ""}, {src: ""}, {src: ""}, {src: ""}
+    {src: "/video/urok1.mp4", poster: "/video/urok1.jpg"}, {src: ""}, {src: ""}, {src: ""}, {src: ""}, {src: ""}
   ];
   const lp = document.getElementById("lplayer"), ph = document.getElementById("pholder");
   const rowsL = document.querySelectorAll(".lrow");
@@ -495,7 +496,7 @@ footer a{color:#fff}
     document.getElementById("pnow").textContent = "Урок " + (i + 1) + " · " + rowsL[i].querySelector(".lt").textContent;
     document.getElementById("pword").textContent = "Урок " + (i + 1);
     const src = LESSONS[i].src;
-    if (src) { lp.hidden = false; ph.hidden = true; if (lp.getAttribute("src") !== src) lp.src = src; if (play) lp.play().catch(() => {}); }
+    if (src) { lp.hidden = false; ph.hidden = true; if (lp.getAttribute("src") !== src) { lp.poster = LESSONS[i].poster || ""; lp.src = src; } if (play) lp.play().catch(() => {}); }
     else { lp.pause(); lp.hidden = true; ph.hidden = false; }
   };
   rowsL.forEach(r => r.addEventListener("click", () => pick(+r.dataset.i, true)));
