@@ -65,7 +65,7 @@ keywords:
 
 Меня ненадолго позвали в пекарню как внешнего директора по развитию. Прибыль была 400 тысяч тенге в месяц, и собственница уже думала о новых площадях и инвесторе.
 
-Диплома пекаря у меня нет. Мне он и не понадобился: я смотрела на цифры и на часы. Второй смены не было, печи полдня стояли. Мы запустили вторую смену, и через месяц прибыль была 5 миллионов тенге в месяц, а выручка выросла примерно на 80 %. Без кредита и без нового оборудования.
+Диплома пекаря у меня нет. Мне он и не понадобился: я смотрела на цифры и на часы. Вторую половину суток печи не работали — второй смены просто не было. Мы её запустили, и через месяц прибыль была 5 миллионов тенге в месяц, а выручка выросла примерно на 80 %. Без кредита и без нового оборудования.
 
 Помогло не образование по профессии, а умение видеть деньги и каждую неделю делать один шаг. Этому учатся на практике, на живых цифрах.
 
@@ -86,7 +86,7 @@ keywords:
 ---
 Источники:
 - World Economic Forum, Future of Jobs Report 2025 — https://www.weforum.org/press/2025/01/future-of-jobs-report-2025-78-million-new-job-opportunities-by-2030-but-urgent-upskilling-needed-to-prepare-workforces/
-- Matt Sigelman, Joseph Fuller, Alex Martin, «Skills-Based Hiring: The Long Road from Pronouncements to Practice», Burning Glass Institute и Harvard Business School, февраль 2024 — https://www.burningglassinstitute.org/s/Skills-Based-Hiring-02122024-vF-srmp.pdf
+- Matt Sigelman, Joseph Fuller, Alex Martin, «Skills-Based Hiring: The Long Road from Pronouncements to Practice», Burning Glass Institute и Harvard Business School, февраль 2024 — https://burningglassinstitute.org/research/skills-based-hiring-2024
 - Erik Brynjolfsson, Danielle Li, Lindsey Raymond, «Generative AI at Work», NBER Working Paper 31161 (позже — Quarterly Journal of Economics, 2025, 140(2)) — https://www.nber.org/papers/w31161
 - Pierre Azoulay, Benjamin F. Jones, J. Daniel Kim, Javier Miranda, «Age and High-Growth Entrepreneurship», American Economic Review: Insights, 2020 — https://www.aeaweb.org/doi/10.1257/aeri.20180582 ; обзор NBER — https://www.nber.org/digest/jul18/when-it-comes-entrepreneurs-youth-isnt-everything
 - Рэй Крок: TIME, «How a Late-Blooming Entrepreneur Made McDonald's the World's Largest Burger Chain» — https://time.com/3774670/mcdonalds-ray-kroc-history ; UNH Paul College, «Raymond “Ray” Kroc» — https://paulcollege.unh.edu/rosenberg/raymond-ray-kroc
