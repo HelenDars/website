@@ -18,6 +18,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 from content import CASES, SERVICES, FAQ  # noqa: E402
+import articles  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://helendars.kz"
@@ -157,7 +158,7 @@ def contact_section(page_name, sec_id="zayavka"):
 
 
 def footer():
-    links = [(f"/{s['slug']}/", s["nav"]) for s in SERVICES] + [("/keisy/", "Кейсы"), ("/#faq", "Вопросы и ответы"), ("/#contact", "Контакты")]
+    links = [(f"/{s['slug']}/", s["nav"]) for s in SERVICES] + [("/keisy/", "Кейсы"), ("/stati/", "Статьи"), ("/#faq", "Вопросы и ответы"), ("/#contact", "Контакты")]
     fl = "\n".join(f'<a href="{h}">{t}</a>' for h, t in links)
     return f"""<footer>
 <div class="wrap">
@@ -439,11 +440,70 @@ def fill_image_sizes():
             c["w"], c["h"] = im.size
 
 
+def build_article(a):
+    path = f"/stati/{a['slug']}/"
+    trail = [("/", "Главная"), ("/stati/", "Статьи"), (path, a["title"])]
+    body = f"""{topbar('/#contact')}
+<main>
+<section class="pageHero"><div class="wrap">
+{crumbs(trail)}
+<h1>{esc(a['title'])}</h1>
+<p class="artBy">Елена Дарс</p>
+</div></section>
+<section class="pageSection"><div class="wrap prose artBody">
+{a['html']}
+{articles.CTA}
+</div></section>
+</main>
+{footer()}"""
+    ld = [
+        {
+            "@type": "Article",
+            "headline": a["title"],
+            "description": a.get("description", ""),
+            "author": PERSON,
+            "publisher": PERSON,
+            "inLanguage": "ru",
+            "mainEntityOfPage": SITE + path,
+            "keywords": ", ".join(a.get("keywords", [])),
+        },
+        breadcrumb_ld(trail),
+    ]
+    return page(path, a["title"] + " | Елена Дарс", a.get("description", ""), body, ld)
+
+
+def build_articles_index(arts):
+    path = "/stati/"
+    trail = [("/", "Главная"), (path, "Статьи")]
+    cards = "".join(
+        f'<a class="linkCard" href="/stati/{a["slug"]}/"><b>{esc(a["title"])}</b><span>{esc(a.get("description", ""))}</span></a>'
+        for a in arts
+    )
+    body = f"""{topbar('/#contact')}
+<main>
+<section class="pageHero"><div class="wrap">
+{crumbs(trail)}
+<h1>Статьи</h1>
+<p class="lead">Про деньги бизнеса, профессии и ИИ — простыми словами, на реальных примерах.</p>
+</div></section>
+<section class="pageSection"><div class="wrap"><div class="linkGrid artGrid">{cards}</div></div></section>
+</main>
+{footer()}"""
+    ld = [{"@type": "CollectionPage", "name": "Статьи Елены Дарс", "url": SITE + path, "about": PERSON}, breadcrumb_ld(trail)]
+    return page(path, "Статьи Елены Дарс — деньги бизнеса, профессии и ИИ", "Статьи Елены Дарс про деньги бизнеса, профессии и ИИ.", body, ld)
+
+
 def main():
     fill_image_sizes()
     paths = [build_service(s) for s in SERVICES]
     paths.append(build_cases_index())
     paths += [build_case(c) for c in CASES]
+    arts = articles.load()
+    if arts:
+        paths.append(build_articles_index(arts))
+        paths += [build_article(a) for a in arts]
+    if os.path.exists(os.path.join(ROOT, "kurs", "index.html")):
+        paths.append("/kurs/")
     write_sitemap(paths)
     update_index()
     print("pages:", len(paths) + 1)

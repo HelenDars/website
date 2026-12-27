@@ -90,3 +90,16 @@ section.pageSection{padding:26px 0 !important; border-top:0}
 }
 .wrap.prose > *{max-width:78ch}
 .prose li .caseMore{margin-top:0; display:inline}
+
+/* articles */
+.artBy{color:var(--muted2); margin:0; font-size:15px}
+.artBody h2{margin-top:30px}
+.artBody hr{border:0; border-top:1px solid var(--stroke); margin:28px 0 14px}
+.artBody hr + p{font-size:13px; color:var(--muted2); word-break:break-word}
+.artBody a{color:var(--accent)}
+.artCta{padding:22px; margin-top:26px; max-width:78ch}
+.artCta b{display:block; font-size:20px; margin-bottom:8px}
+.artCta p{margin:0 0 16px}
+.artCta .btn{display:inline-flex}
+.artGrid{grid-template-columns:repeat(2,1fr)}
+@media (max-width:640px){.artGrid{grid-template-columns:1fr}}
