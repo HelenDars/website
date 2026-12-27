@@ -56,6 +56,8 @@ p{margin:0}
 .heroNote{font-size:14px;color:var(--mutedD);margin-top:12px}
 .video{position:relative;margin-top:30px;border-radius:22px;overflow:hidden;border:3px solid var(--yellow);aspect-ratio:16/10;background:#000}
 .video img{width:100%;height:100%;object-fit:cover;object-position:50% 8%}
+.video.photo{cursor:default}
+.video.photo img{object-position:50% 20%}
 .video .tag{position:absolute;left:14px;top:14px;background:var(--yellow);color:var(--ink);font-weight:800;font-size:20px;line-height:1.1;padding:8px 12px;border-radius:10px;max-width:70%}
 .video .play{position:absolute;left:50%;top:55%;width:74px;height:74px;margin:-37px 0 0 -37px;border-radius:50%;background:var(--yellow);display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4)}
 .video .play:after{content:"";border-left:24px solid var(--ink);border-top:15px solid transparent;border-bottom:15px solid transparent;margin-left:6px}
@@ -153,6 +155,7 @@ input[type=range]{width:100%;margin:16px 0 4px;accent-color:var(--ink);height:28
 .video{display:block;width:100%;padding:0;cursor:pointer;font:inherit;text-align:left}
 .video .tag,.video .play,.video .soon{position:absolute}
 .lcover{border:0;padding:0;width:100%;cursor:pointer;display:block;overflow:hidden}
+.lcover.ph{position:relative;aspect-ratio:16/10;background:var(--navy);display:flex;align-items:flex-end;padding:14px;cursor:default}
 .lcover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%}
 .lplay{background:var(--yellow)}
 .lplay:after{border-left-color:var(--ink)}
@@ -239,11 +242,10 @@ footer a{color:#fff}
 <div class="timer"><div class="t">Ваша персональная цена — 39 000 ₸. Действует ещё</div><div class="plates" aria-live="off"><div><b class="js-h">06</b><span>ч</span></div><div><b class="js-m">00</b><span>мин</span></div><div><b class="js-s">00</b><span>сек</span></div></div><div class="t">Обычная цена — 64 000 ₸</div></div>
 <p class="heroNote">Курс в записи · 6 шагов · программировать не нужно</p>
 </div>
-<button type="button" class="video js-play" data-video="/video/urok1.mp4" aria-label="Смотреть урок 1: Двадцать советов">
-<img src="/video/urok1.webp" width="540" height="960" alt="" decoding="async">
-<span class="play" aria-hidden="true"></span>
-<span class="soon">1:19</span>
-</button>
+<div class="video photo">
+<img src="/img/elena-dars.webp" width="800" height="1200" alt="Елена Дарс" decoding="async">
+<span class="soon">Видео о курсе — скоро</span>
+</div>
 </div>
 </section>
 
@@ -251,30 +253,30 @@ footer a{color:#fff}
 <section class="light lessons" id="lessons">
 <div class="w">
 <div class="lhead"><h2>Уроки курса</h2><div class="lnav"><button type="button" class="lprev" aria-label="Предыдущий урок">←</button><button type="button" class="lnext" aria-label="Следующий урок">→</button></div></div>
-<p class="sub">6 коротких видео — по минуте. Нажмите, чтобы посмотреть.</p>
+<p class="sub">6 коротких видео — по минуте. Видео появятся здесь в ближайшие дни.</p>
 <div class="ltrack" tabindex="0" aria-label="Уроки курса, листаются вбок">
 <article class="lesson">
-<button type="button" class="lcover js-play" data-video="/video/urok1.mp4" aria-label="Смотреть урок 1"><img src="/video/urok1.webp" width="540" height="960" alt="" loading="lazy" decoding="async"><span class="lplay" aria-hidden="true"></span><span class="ldur">1:19</span></button>
+<div class="lcover ph"><span class="lword">Двадцать советов</span><span class="lsoon">Скоро</span></div>
 <div class="lmeta"><span class="lnum">Урок 1</span><h3>Двадцать советов: кто такой внешний директор по развитию</h3></div>
 </article>
 <article class="lesson">
-<button type="button" class="lcover js-play" data-video="/video/urok2.mp4" aria-label="Смотреть урок 2"><img src="/video/urok2.webp" width="540" height="960" alt="" loading="lazy" decoding="async"><span class="lplay" aria-hidden="true"></span><span class="ldur">1:18</span></button>
+<div class="lcover ph"><span class="lword">Ваш опыт</span><span class="lsoon">Скоро</span></div>
 <div class="lmeta"><span class="lnum">Урок 2</span><h3>Вам 40 или 50? Ваш опыт теперь стоит денег</h3></div>
 </article>
 <article class="lesson">
-<button type="button" class="lcover js-play" data-video="/video/urok3.mp4" aria-label="Смотреть урок 3"><img src="/video/urok3.webp" width="540" height="960" alt="" loading="lazy" decoding="async"><span class="lplay" aria-hidden="true"></span><span class="ldur">1:05</span></button>
+<div class="lcover ph"><span class="lword">Один лист</span><span class="lsoon">Скоро</span></div>
 <div class="lmeta"><span class="lnum">Урок 3</span><h3>Один лист: что сказать на первой встрече</h3></div>
 </article>
 <article class="lesson">
-<button type="button" class="lcover js-play" data-video="/video/urok4.mp4" aria-label="Смотреть урок 4"><img src="/video/urok4.webp" width="540" height="960" alt="" loading="lazy" decoding="async"><span class="lplay" aria-hidden="true"></span><span class="ldur">0:58</span></button>
+<div class="lcover ph"><span class="lword">Каждый месяц</span><span class="lsoon">Скоро</span></div>
 <div class="lmeta"><span class="lnum">Урок 4</span><h3>Почему владелец платит каждый месяц</h3></div>
 </article>
 <article class="lesson">
-<button type="button" class="lcover js-play" data-video="/video/urok5.mp4" aria-label="Смотреть урок 5"><img src="/video/urok5.webp" width="540" height="960" alt="" loading="lazy" decoding="async"><span class="lplay" aria-hidden="true"></span><span class="ldur">1:02</span></button>
+<div class="lcover ph"><span class="lword">Без продаж</span><span class="lsoon">Скоро</span></div>
 <div class="lmeta"><span class="lnum">Урок 5</span><h3>Как найти клиентов, не продавая себя</h3></div>
 </article>
 <article class="lesson">
-<button type="button" class="lcover js-play" data-video="/video/urok6.mp4" aria-label="Смотреть урок 6"><img src="/video/urok6.webp" width="540" height="960" alt="" loading="lazy" decoding="async"><span class="lplay" aria-hidden="true"></span><span class="ldur">1:07</span></button>
+<div class="lcover ph"><span class="lword">ИИ и вы</span><span class="lsoon">Скоро</span></div>
 <div class="lmeta"><span class="lnum">Урок 6</span><h3>ИИ есть и у владельца. Зачем ему вы?</h3></div>
 </article>
 </div>
