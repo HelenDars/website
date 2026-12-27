@@ -158,7 +158,7 @@ def contact_section(page_name, sec_id="zayavka"):
 
 
 def footer():
-    links = [(f"/{s['slug']}/", s["nav"]) for s in SERVICES] + [("/keisy/", "Кейсы"), ("/stati/", "Статьи"), ("/#faq", "Вопросы и ответы"), ("/#contact", "Контакты")]
+    links = [(f"/{s['slug']}/", s["nav"]) for s in SERVICES] + [("/keisy/", "Кейсы"), ("/kurs/", "Курс «Внешний директор по развитию»"), ("/stati/", "Статьи"), ("/#faq", "Вопросы и ответы"), ("/#contact", "Контакты")]
     fl = "\n".join(f'<a href="{h}">{t}</a>' for h, t in links)
     return f"""<footer>
 <div class="wrap">
