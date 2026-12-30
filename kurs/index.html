@@ -79,7 +79,7 @@ p{margin:0}
 .calc{margin-top:28px;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 10px 40px rgba(13,18,34,.08)}
 .calcIn{padding:22px}
 .lbl{font-weight:600;font-size:16px}
-.chips{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:12px}
+.chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
 .chips button{min-height:52px;border-radius:14px;border:1.5px solid #d7dae2;background:#fff;font:inherit;font-size:20px;font-weight:600;color:var(--ink);cursor:pointer}
 .chips button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
 .feeRow{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:26px}
@@ -220,6 +220,7 @@ footer a{color:#fff}
   .calc{display:grid;grid-template-columns:1.2fr 1fr;max-width:900px}
   .calcIn,.res{padding:32px}
   .mats{grid-template-columns:1fr 1fr}
+  .mat.wide{grid-column:1/-1}
   .faq{max-width:820px}
   .author{grid-template-columns:300px 1fr;gap:48px;align-items:center}
   .author img{width:300px;height:300px}
@@ -277,6 +278,14 @@ footer a{color:#fff}
    ]
   }
  ]
+}
+</script>
+<script>
+// Meta Pixel: put Elena's pixel ID here (public, not a secret); empty = pixel off
+window.META_PIXEL = "";
+if (window.META_PIXEL) {
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
+  fbq("init", window.META_PIXEL); fbq("track", "PageView");
 }
 </script>
 </head>
@@ -368,26 +377,24 @@ footer a{color:#fff}
 <section class="light">
 <div class="w">
 <h2>Сколько можно зарабатывать?</h2>
-<p class="sub">Выберите, сколько клиентов хотите вести и сколько берёте с каждого.</p>
+<p class="sub">С одного клиента — от 300 000 до 500 000 ₸ в месяц. Выберите, сколько клиентов хотите вести и сколько берёте с каждого.</p>
 <div class="calc">
 <div class="calcIn">
 <div class="lbl" id="cLbl">Сколько у вас клиентов</div>
 <div class="chips" role="group" aria-labelledby="cLbl">
-<button type="button" data-n="1" aria-pressed="false">1</button>
-<button type="button" data-n="2" aria-pressed="true">2</button>
+<button type="button" data-n="1" aria-pressed="true">1</button>
+<button type="button" data-n="2" aria-pressed="false">2</button>
 <button type="button" data-n="3" aria-pressed="false">3</button>
-<button type="button" data-n="5" aria-pressed="false">5</button>
-<button type="button" data-n="8" aria-pressed="false">8</button>
 </div>
 <div class="feeRow"><label class="lbl" for="fee">Каждый платит в месяц</label><b id="feeOut">300 000 ₸</b></div>
-<input type="range" id="fee" min="100000" max="1000000" step="50000" value="300000">
-<div class="scale"><span>100 тыс. ₸</span><span>1 млн ₸</span></div>
+<input type="range" id="fee" min="300000" max="500000" step="50000" value="300000">
+<div class="scale"><span>300 тыс. ₸</span><span>500 тыс. ₸</span></div>
 </div>
 <div class="res" aria-live="polite">
 <div class="lbl">Ваш доход в месяц</div>
-<div class="sum" id="sum">600 000 ₸</div>
-<p id="sumNote">Два клиента по 300 000 ₸.</p>
-<small>Расчёт до налогов. Цену назначаете вы. Это пример расчёта, а не обещание дохода.</small>
+<div class="sum" id="sum">300 000 ₸</div>
+<p id="sumNote">Один клиент по 300 000 ₸.</p>
+<small>Пример расчёта, не гарантия: 1 клиент — 300 000 ₸; 3 клиента — 900 000 ₸; 3 клиента по 500 000 — 1 500 000 ₸ в месяц. Расчёт до налогов, цену назначаете вы.</small>
 </div>
 </div>
 </div>
@@ -399,6 +406,7 @@ footer a{color:#fff}
 <h2>В курсе — <span class="yt">готовые материалы</span></h2>
 <p class="sub">Не нужно ничего собирать с нуля: берёте и работаете с первым клиентом.</p>
 <div class="mats">
+<div class="mat wide"><b>Дорожная карта и пакет документов</b><span>Дорожная карта по ведению бизнеса клиента. Документы: договор с владельцем, анкета бизнеса, карта потерь, отчёт на одном листе, план на 5 недель, акт, расчёт цены.</span></div>
 <div class="mat"><b>Таблица денег бизнеса</b><span>Выручка, прибыль и движение денег владельца на одной странице.</span></div>
 <div class="mat"><b>«Карта потерь»</b><span>Шаблон: где бизнес теряет деньги и что исправлять в первую очередь.</span></div>
 <div class="mat"><b>Тексты сообщений владельцу</b><span>Первое сообщение, просьба о цифрах, приглашение на встречу.</span></div>
@@ -453,21 +461,21 @@ footer a{color:#fff}
 <h3>Сам</h3>
 <div class="tp"><span class="js-t0">…</span><span class="old js-o0"></span></div>
 <p>Проходите в своём темпе.</p>
-<ul><li>6 видеоуроков в записи</li><li>Все материалы: таблица денег бизнеса, «Карта потерь», лист для встречи с владельцем, тексты первых сообщений, расчёт цены своей работы</li><li>3 ИИ-помощника: проверка цифр, отчёт владельцу, подготовка к встрече</li><li>Сертификат в конце курса</li></ul>
+<ul><li>6 видеоуроков в записи</li><li>Дорожная карта по ведению бизнеса клиента и пакет документов: договор с владельцем, анкета бизнеса, карта потерь, отчёт на одном листе, план на 5 недель, акт, расчёт цены</li><li>Материалы: таблица денег бизнеса, лист для встречи с владельцем, тексты первых сообщений</li><li>3 ИИ-помощника: проверка цифр, отчёт владельцу, подготовка к встрече</li><li>Сертификат в конце курса</li></ul>
 <a class="btn js-tier" data-i="0" href="#price">Выбрать «Сам»</a>
 </div>
 <div class="tier hot">
 <h3>С куратором</h3>
 <div class="tp"><span class="js-t1">…</span><span class="old js-o1"></span></div>
 <p>Куратор ведёт вас все 30 дней.</p>
-<ul><li>Всё из тарифа «Сам»</li><li>Куратор проверяет задание по каждому уроку — 6 проверок</li><li>Чат с куратором для вопросов — 30 дней</li><li>Разбор вашего «одного листа» по реальному бизнесу — письменно</li></ul>
+<ul><li>Всё из тарифа «Сам», включая дорожную карту и пакет документов</li><li>Куратор проверяет задание по каждому уроку — 6 проверок</li><li>Чат с куратором для вопросов — 30 дней</li><li>Разбор вашего «одного листа» по реальному бизнесу — письменно</li></ul>
 <a class="btn js-tier" data-i="1" href="#price">Выбрать «С куратором»</a>
 </div>
 <div class="tier">
 <h3>Лично с Еленой</h3>
 <div class="tp"><span class="js-t2">…</span><span class="old js-o2"></span></div>
 <p>Ваш первый клиент — вместе с Еленой.</p>
-<ul><li>Всё из курса</li><li>Задания проверяет Елена</li><li>3 встречи с Еленой в Zoom по 60 минут: ваш первый клиент, его цифры, ваша цена и договор</li><li>60 дней поддержки в WhatsApp после курса</li><li>Не больше 5 человек в месяц</li></ul>
+<ul><li>Всё из курса, включая дорожную карту и пакет документов</li><li>Задания проверяет Елена</li><li>3 встречи с Еленой в Zoom по 60 минут: ваш первый клиент, его цифры, ваша цена и договор</li><li>60 дней поддержки в WhatsApp после курса</li><li>Не больше 5 человек в месяц</li></ul>
 <a class="btn js-tier" data-i="2" href="#price">Выбрать «Лично с Еленой»</a>
 </div>
 </div>
@@ -517,6 +525,7 @@ footer a{color:#fff}
       document.querySelectorAll('.js-tier[data-i="' + i + '"]').forEach(a => {
         a.href = t.pay || "https://api.whatsapp.com/send?phone=77022681777&text=" + encodeURIComponent("Хочу курс, тариф «" + t.name + "» за " + money(now).replace(/\u00a0/g, " "));
         a.target = "_blank"; a.rel = "noopener";
+        a.dataset.value = now;
       });
     });
   };
@@ -536,6 +545,9 @@ footer a{color:#fff}
     document.querySelectorAll(".js-hms").forEach(e => { e.textContent = hh + ":" + mm + ":" + ss; });
   };
   setPrices(false);
+  document.querySelectorAll(".js-tier").forEach(a => a.addEventListener("click", () => {
+    if (window.fbq) fbq("track", "InitiateCheckout", {value: +a.dataset.value, currency: "KZT", content_name: TIERS[+a.dataset.i].name});
+  }));
   const timerId = setInterval(tick, 1000);
   tick();
   const y = document.getElementById("year"); if (y) y.textContent = new Date().getFullYear();
@@ -586,7 +598,7 @@ footer a{color:#fff}
   const words = {1: "Один клиент", 2: "Два клиента", 3: "Три клиента", 5: "Пять клиентов", 8: "Восемь клиентов"};
   const fee = document.getElementById("fee");
   const chips = document.querySelectorAll(".chips button");
-  let n = 2;
+  let n = 1;
   const draw = () => {
     const f = +fee.value;
     document.getElementById("feeOut").textContent = fmt(f);
