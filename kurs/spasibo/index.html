@@ -20,7 +20,7 @@ a.back{display:inline-block;margin-top:18px;color:rgba(255,255,255,.6);font-size
 // Meta Pixel: the same ID as on /kurs/; empty = pixel off
 window.META_PIXEL = "";
 // Payment service redirects here after payment: /kurs/spasibo/?t=sam|kurator|lichno&v=<amount>
-const TIERS = {sam: ["Сам", 39900], kurator: ["С куратором", 75000], lichno: ["Лично с Еленой", 350000]};
+const TIERS = {sam: ["Сам", 39900], kurator: ["С куратором", 74950], lichno: ["Лично с Еленой", 349950]};
 const q = new URLSearchParams(location.search), tier = TIERS[q.get("t")] || null;
 const value = +q.get("v") || (tier ? tier[1] : 0);
 if (window.META_PIXEL) {
