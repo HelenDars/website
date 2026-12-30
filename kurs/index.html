@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Внешний директор по развитию — онлайн-курс Елены Дарс</title>
-<meta name="description" content="Новая профессия с ИИ: находите, где владелец бизнеса теряет деньги, и ведите его к прибыли. 6 коротких уроков в записи. Автор — Елена Дарс, с 2012 года.">
+<meta name="description" content="Новая профессия с ИИ: находите, где владелец бизнеса теряет деньги, и ведите его к прибыли. 30 уроков в записи. Автор — Елена Дарс, с 2012 года.">
 <meta name="theme-color" content="#0b1022">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://helendars.kz/kurs/">
@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="Елена Дарс">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:title" content="Внешний директор по развитию — онлайн-курс Елены Дарс">
-<meta property="og:description" content="Новая профессия с ИИ: находите, где владелец бизнеса теряет деньги, и ведите его к прибыли. 6 коротких уроков в записи. Автор — Елена Дарс, с 2012 года.">
+<meta property="og:description" content="Новая профессия с ИИ: находите, где владелец бизнеса теряет деньги, и ведите его к прибыли. 30 уроков в записи. Автор — Елена Дарс, с 2012 года.">
 <meta property="og:url" content="https://helendars.kz/kurs/">
 <meta property="og:image" content="https://helendars.kz/og-kurs.jpg">
 <meta property="og:image:width" content="1200">
@@ -75,6 +75,27 @@ p{margin:0}
 .step{display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start}
 .num{width:52px;height:52px;border-radius:14px;background:var(--yellow);color:var(--ink);font-weight:800;font-size:26px;display:grid;place-items:center}
 .step p{margin-top:8px}
+/* who, program, sources */
+.fit{display:grid;gap:16px;margin-top:26px}
+.fit > div{background:#fff;border-radius:20px;padding:22px}
+.fit h3{margin:0 0 12px;font-size:20px}
+.fit ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.fit li{position:relative;padding-left:28px}
+.fitYes li:before{content:"";position:absolute;left:3px;top:6px;width:11px;height:6px;border-left:3px solid #1f9d55;border-bottom:3px solid #1f9d55;transform:rotate(-45deg)}
+.fitNo li:before,.fitNo li:after{content:"";position:absolute;left:3px;top:11px;width:14px;height:3px;background:#d64545;transform:rotate(45deg)}
+.fitNo li:after{transform:rotate(-45deg)}
+.weeks{display:grid;gap:12px;margin-top:28px}
+.week{background:var(--navy2);border-radius:18px;padding:0 18px}
+.week summary{list-style:none;cursor:pointer;padding:18px 0;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;color:#fff;font-weight:600}
+.week summary::-webkit-details-marker{display:none}
+.week summary b{color:var(--yellow)}
+.week summary i{font-style:normal;font-weight:400;color:var(--mutedD);font-size:14px;margin-left:auto}
+.week ol{list-style:none;margin:0;padding:0 0 16px;display:grid;gap:8px}
+.week li{display:grid;grid-template-columns:34px 1fr;gap:10px;color:var(--mutedD)}
+.week li span{width:28px;height:28px;border-radius:8px;background:rgba(255,210,63,.15);color:var(--yellow);font-weight:700;font-size:13px;display:grid;place-items:center}
+.srcs{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:10px}
+.srcs li{background:#fff;border-radius:14px;padding:14px 16px 14px 44px;position:relative}
+.srcs li:before{content:"";position:absolute;left:16px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:4px;background:var(--yellow)}
 /* why now, roadmap */
 .why p{color:var(--mutedD);margin:14px 0 0;max-width:62ch}
 .whyStat{margin:24px 0 10px;border-left:4px solid var(--yellow);padding:6px 0 6px 18px}
@@ -232,6 +253,9 @@ footer a{color:#fff}
   .hero .btn{display:inline-flex;min-width:340px}
   .points{grid-template-columns:repeat(3,1fr);gap:30px}
   .road{grid-template-columns:1fr 1fr}
+  .fit{grid-template-columns:1.4fr 1fr}
+  .weeks{grid-template-columns:1fr 1fr;align-items:start}
+  .srcs{grid-template-columns:repeat(3,1fr)}
   .whyStat b{font-size:34px}
   .steps{grid-template-columns:1fr 1fr;gap:34px 48px}
   .calc{display:grid;grid-template-columns:1.2fr 1fr;max-width:900px}
@@ -284,10 +308,10 @@ footer a{color:#fff}
    "mainEntity": [
     {"@type": "Question", "name": "Кто такой внешний директор по развитию?", "acceptedAnswer": {"@type": "Answer", "text": "Специалист со стороны: находит, где владелец теряет деньги, считает с помощью ИИ и доводит исправления до результата. Работает с несколькими компаниями."}},
     {"@type": "Question", "name": "Мне 40+, не поздно?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Опыт в бизнесе — главное преимущество, ИИ осваивается быстро."}},
-    {"@type": "Question", "name": "Сколько уроков и как долго?", "acceptedAnswer": {"@type": "Answer", "text": "6 коротких уроков в записи, каждый — один шаг на настоящем бизнесе."}},
+    {"@type": "Question", "name": "Сколько уроков и как долго?", "acceptedAnswer": {"@type": "Answer", "text": "30 уроков по 10–15 минут в записи: смотрите и сразу делаете. Один урок в день — курс на 30 дней, кто быстрее — пройдёт за неделю."}},
     {"@type": "Question", "name": "Сколько клиентов можно вести?", "acceptedAnswer": {"@type": "Answer", "text": "Столько, сколько потянете. Начните с одного, параллельно с основной работой. Освоитесь — добавите второго и третьего. Проверку цифр и отчёты берут на себя ИИ-помощники, поэтому каждый следующий клиент даётся легче."}},
     {"@type": "Question", "name": "Я не программист. Получится?", "acceptedAnswer": {"@type": "Answer", "text": "Программировать не нужно. ИИ вы пишете обычными словами — как ставите задачу новому сотруднику."}},
-    {"@type": "Question", "name": "У меня пока нет клиентов", "acceptedAnswer": {"@type": "Answer", "text": "С этого и начнём. Шаг 5 целиком об этом: кому написать первым, какой вопрос задать, как провести встречу и какую цену назвать. Тексты сообщений — готовые."}},
+    {"@type": "Question", "name": "У меня пока нет клиентов", "acceptedAnswer": {"@type": "Answer", "text": "С этого и начнём. Вся вторая неделя об этом: кому написать первым, какой вопрос задать, как провести встречу и какую цену назвать. Тексты сообщений — готовые."}},
     {"@type": "Question", "name": "Хватит ли моего опыта?", "acceptedAnswer": {"@type": "Answer", "text": "Если вы вели бизнес, отдел, продажи, склад или учёт — хватит."}},
     {"@type": "Question", "name": "Владелец сам спросит ChatGPT. Зачем ему я?", "acceptedAnswer": {"@type": "Answer", "text": "Спросит и получит двадцать советов. Выбрать один, проверить цифры и довести до конца он не успевает. За это вам и платят."}},
     {"@type": "Question", "name": "Почему владелец покажет мне свои цифры?", "acceptedAnswer": {"@type": "Answer", "text": "Начните с того, кто вам уже доверяет: со знакомого владельца или со своего бизнеса. В курсе есть готовый текст сообщения, в котором вы объясняете владельцу, зачем вам его цифры и что он получит взамен: где он теряет деньги и как их вернуть."}},
@@ -334,13 +358,13 @@ if (window.META_PIXEL) {
 <!-- 1b. Уроки: плеер 16:9 в блоке страницы -->
 <section class="light lessons" id="lessons">
 <div class="w">
-<h2>Уроки курса</h2>
-<p class="sub">6 коротких уроков можно посмотреть прямо здесь, на странице.</p>
+<h2>Посмотрите первые уроки</h2>
+<p class="sub">Шесть коротких видео — прямо здесь, на странице.</p>
 <div class="player">
 <video id="lplayer" controls playsinline preload="none" hidden></video>
-<div class="pholder" id="pholder"><span class="lword" id="pword">Урок 1</span><span class="psoon">Видео скоро появится</span></div>
+<div class="pholder" id="pholder"><span class="lword" id="pword">Видео 1</span><span class="psoon">Видео скоро появится</span></div>
 </div>
-<p class="pnow" id="pnow">Урок 1 · Двадцать советов: кто такой внешний директор по развитию</p>
+<p class="pnow" id="pnow">Видео 1 · Двадцать советов: кто такой внешний директор по развитию</p>
 <ol class="llist">
 <li><button type="button" class="lrow" data-i="0"><span class="ln">1</span><span class="lt">Двадцать советов: кто такой внешний директор по развитию</span><span class="ls">скоро</span></button></li>
 <li><button type="button" class="lrow" data-i="1"><span class="ln">2</span><span class="lt">Вам 40 или 50? Ваш опыт теперь стоит денег</span><span class="ls">скоро</span></button></li>
@@ -352,7 +376,7 @@ if (window.META_PIXEL) {
 <div class="full">
 <h3>В полном курсе</h3>
 <ul>
-<li>6 шагов профессии: от «за что мне заплатят» до работы с несколькими клиентами</li>
+<li>30 уроков за 4 недели: от «за что мне заплатят» до работы с 3–5 клиентами</li>
 <li>Готовые материалы: таблица денег бизнеса, «Карта потерь», тексты сообщений владельцу</li>
 <li>3 ИИ-помощника: проверка цифр, отчёт владельцу, подготовка к встрече</li>
 </ul>
@@ -372,6 +396,28 @@ if (window.META_PIXEL) {
 </div>
 </section>
 
+<!-- 1d. Кому подходит (Елена 30.12) -->
+<section class="light">
+<div class="w">
+<h2>Кому подходит курс</h2>
+<div class="fit">
+<div class="fitYes"><h3>Подходит, если вы</h3><ul>
+<li>вели свой бизнес — сейчас или раньше</li>
+<li>руководили отделом продаж, филиалом, магазином, складом, производством</li>
+<li>бухгалтер, финансист, экономист</li>
+<li>коммерческий директор или менеджер по продажам с опытом от 3 лет</li>
+<li>работали в банке с бизнес-клиентами</li>
+<li>маркетолог, управляющий, администратор с опытом от 3 лет</li>
+</ul></div>
+<div class="fitNo"><h3>Не подходит, если</h3><ul>
+<li>нет опыта работы в бизнесе</li>
+<li>ждёте пассивный доход без общения с людьми</li>
+<li>не готовы каждый день делать задание урока</li>
+</ul></div>
+</div>
+</div>
+</section>
+
 <!-- 2. Проблема -->
 <section class="light">
 <div class="w">
@@ -385,19 +431,36 @@ if (window.META_PIXEL) {
 </div>
 </section>
 
-<!-- 3. 6 шагов -->
+<!-- 3. Программа: 30 уроков, 4 недели (Елена 30.12) -->
 <section class="dark" id="program">
 <div class="w">
-<h2>Вся профессия — за <span class="yt">6 шагов</span></h2>
-<p class="sub">Короткие уроки в записи. Сначала тренируетесь на бизнесе знакомого или на моих кейсах. Первого клиента берёте на шаге 5.</p>
-<div class="steps">
-<div class="step"><div class="num">1</div><div><h3>За что вам будут платить</h3><p>Как за минуту объяснить владельцу, чем вы полезны его бизнесу.</p></div></div>
-<div class="step"><div class="num">2</div><div><h3>Как читать деньги бизнеса</h3><p>Выручка, прибыль, движение денег и точка безубыточности — на одной странице.</p></div></div>
-<div class="step"><div class="num">3</div><div><h3>Как найти, где теряются деньги</h3><p>8 мест потерь на разборе пекарни. На руках — «Карта потерь» и план для владельца на 5 недель.</p></div></div>
-<div class="step"><div class="num">4</div><div><h3>Как отдать рутину ИИ</h3><p>Три ИИ-помощника проверяют цифры, готовят отчёт владельцу и вас — к встрече.</p></div></div>
-<div class="step"><div class="num">5</div><div><h3>Как получить первого клиента</h3><p>Один вопрос о его деньгах вместо «продажи себя»: кому написать, как провести встречу, какую цену назвать.</p></div></div>
-<div class="step"><div class="num">6</div><div><h3>Как вести клиентов каждый месяц</h3><p>Шаг на неделю и отчёт: владелец видит результат и понимает, за что платит. Потом — второй и третий клиент.</p></div></div>
+<h2>Программа: <span class="yt">30 уроков за 4 недели</span></h2>
+<p class="sub">30 уроков по 10–15 минут. Смотрите и сразу делаете. Один урок в день, а кто быстрее — пройдёт за неделю. Уроки в записи Zoom с презентациями.</p>
+<div class="weeks">
+<details class="week" open><summary><b>Неделя 1</b> Профессия и деньги бизнеса<i>7 уроков</i></summary><ol><li><span>1</span>Кто такой внешний директор и за что платят</li><li><span>2</span>Ваш опыт как капитал</li><li><span>3</span>Выбираем 3 ниши</li><li><span>4</span>Деньги бизнеса на одной странице</li><li><span>5</span>Маржа и точка безубыточности</li><li><span>6</span>Настраиваем ИИ-помощника</li><li><span>7</span>Практика: таблица денег знакомого бизнеса</li></ol></details>
+<details class="week" open><summary><b>Неделя 2</b> Потери и первые клиенты<i>7 уроков</i></summary><ol><li><span>8</span>Восемь мест, где бизнес теряет деньги</li><li><span>9</span>Анкета бизнеса</li><li><span>10</span>Карта потерь на кейсе пекарни</li><li><span>11</span>Где брать клиентов: 10 источников</li><li><span>12</span>Первое сообщение: один вопрос о деньгах</li><li><span>13</span>Практика: 30 владельцев, первые 10 сообщений</li><li><span>14</span>Переписка и встреча</li></ol></details>
+<details class="week" open><summary><b>Неделя 3</b> Встреча, цена, договор<i>7 уроков</i></summary><ol><li><span>15</span>Первая встреча: сценарий на 40 минут</li><li><span>16</span>Лист на одной странице</li><li><span>17</span>Ваша цена 300–500 тыс. ₸</li><li><span>18</span>Договор, акт, оплата</li><li><span>19</span>ИИ проверяет цифры и готовит отчёт</li><li><span>20</span>План на 5 недель</li><li><span>21</span>Практика: первая встреча</li></ol></details>
+<details class="week" open><summary><b>Неделя 4</b> Ведение клиента и рост<i>9 уроков</i></summary><ol><li><span>22</span>Еженедельный ритм «сделали?»</li><li><span>23</span>Ежемесячный отчёт на одном листе</li><li><span>24</span>Как вести клиента 6–12 месяцев</li><li><span>25</span>Работа с командой клиента</li><li><span>26</span>3–5 клиентов одновременно</li><li><span>27</span>Как клиент приводит следующего</li><li><span>28</span>План дохода и финансовая подушка</li><li><span>29</span>Личный бренд и кейсы</li><li><span>30</span>План на 2027, итоговое задание, сертификат</li></ol></details>
 </div>
+</div>
+</section>
+
+<!-- 3b. Где брать клиентов (Елена 30.12) -->
+<section class="light">
+<div class="w">
+<h2>Где брать клиентов</h2>
+<p class="sub">С первым клиентом начинаете работать со второй недели.</p>
+<ul class="srcs">
+<li>Знакомые владельцы и бывшие работодатели</li>
+<li>Поставщики и подрядчики, с которыми работали</li>
+<li>Отраслевые чаты WhatsApp и Telegram</li>
+<li>2ГИС — владельцы в вашей нише</li>
+<li>Instagram владельцев</li>
+<li>Бизнес-клубы и выставки</li>
+<li>Бухгалтеры и банки как партнёры</li>
+<li>Рекомендации клиентов</li>
+<li>Свой контент в соцсетях</li>
+</ul>
 </div>
 </section>
 
@@ -452,10 +515,10 @@ if (window.META_PIXEL) {
 <div class="faq">
 <details><summary>Кто такой внешний директор по развитию?</summary><p>Специалист со стороны: находит, где владелец теряет деньги, считает с помощью ИИ и доводит исправления до результата. Работает с несколькими компаниями.</p></details>
 <details><summary>Мне 40+, не поздно?</summary><p>Нет. Опыт в бизнесе — главное преимущество, ИИ осваивается быстро.</p></details>
-<details><summary>Сколько уроков и как долго?</summary><p>6 коротких уроков в записи, каждый — один шаг на настоящем бизнесе.</p></details>
+<details><summary>Сколько уроков и как долго?</summary><p>30 уроков по 10–15 минут в записи: смотрите и сразу делаете. Один урок в день — курс на 30 дней, кто быстрее — пройдёт за неделю.</p></details>
 <details><summary>Сколько клиентов можно вести?</summary><p>Столько, сколько потянете. Начните с одного, параллельно с основной работой. Освоитесь — добавите второго и третьего. Проверку цифр и отчёты берут на себя ИИ-помощники, поэтому каждый следующий клиент даётся легче.</p></details>
 <details><summary>Я не программист. Получится?</summary><p>Программировать не нужно. ИИ вы пишете обычными словами — как ставите задачу новому сотруднику.</p></details>
-<details><summary>У меня пока нет клиентов</summary><p>С этого и начнём. Шаг 5 целиком об этом: кому написать первым, какой вопрос задать, как провести встречу и какую цену назвать. Тексты сообщений — готовые.</p></details>
+<details><summary>У меня пока нет клиентов</summary><p>С этого и начнём. Вся вторая неделя об этом: кому написать первым, какой вопрос задать, как провести встречу и какую цену назвать. Тексты сообщений — готовые.</p></details>
 <details><summary>Хватит ли моего опыта?</summary><p>Если вы вели бизнес, отдел, продажи, склад или учёт — хватит.</p></details>
 <details><summary>Владелец сам спросит ChatGPT. Зачем ему я?</summary><p>Спросит и получит двадцать советов. Выбрать один, проверить цифры и довести до конца он не успевает. За это вам и платят.</p></details>
 <details><summary>Почему владелец покажет мне свои цифры?</summary><p>Начните с того, кто вам уже доверяет: со знакомого владельца или со своего бизнеса. В курсе есть готовый текст сообщения, в котором вы объясняете владельцу, зачем вам его цифры и что он получит взамен: где он теряет деньги и как их вернуть.</p></details>
@@ -491,7 +554,7 @@ if (window.META_PIXEL) {
 <h3>Сам</h3>
 <div class="tp"><span class="js-t0">…</span><span class="old js-o0"></span></div>
 <p>Проходите в своём темпе.</p>
-<ul><li>6 видеоуроков в записи</li><li>Дорожная карта по ведению бизнеса клиента и пакет документов: договор с владельцем, анкета бизнеса, карта потерь, отчёт на одном листе, план на 5 недель, акт, расчёт цены</li><li>Материалы: таблица денег бизнеса, лист для встречи с владельцем, тексты первых сообщений</li><li>3 ИИ-помощника: проверка цифр, отчёт владельцу, подготовка к встрече</li><li>Сертификат в конце курса</li></ul>
+<ul><li>30 уроков в записи по 10–15 минут</li><li>Дорожная карта по ведению бизнеса клиента и пакет документов: договор с владельцем, анкета бизнеса, карта потерь, отчёт на одном листе, план на 5 недель, акт, расчёт цены</li><li>Материалы: таблица денег бизнеса, лист для встречи с владельцем, тексты первых сообщений</li><li>3 ИИ-помощника: проверка цифр, отчёт владельцу, подготовка к встрече</li><li>Сертификат в конце курса</li></ul>
 <div class="pay">
 <a class="btn js-kaspi" data-i="0" href="https://pay.kaspi.kz/pay/txb8ume3" target="_blank" rel="noopener">Оплатить в Kaspi</a>
 <div class="sumHint">В Kaspi введите сумму: <b class="js-t0">…</b></div>
@@ -503,7 +566,7 @@ if (window.META_PIXEL) {
 <h3>С куратором</h3>
 <div class="tp"><span class="js-t1">…</span><span class="old js-o1"></span></div>
 <p>Куратор ведёт вас все 30 дней.</p>
-<ul><li>Всё из тарифа «Сам», включая дорожную карту и пакет документов</li><li>Куратор проверяет задание по каждому уроку — 6 проверок</li><li>Чат с куратором для вопросов — 30 дней</li><li>Разбор вашего «одного листа» по реальному бизнесу — письменно</li></ul>
+<ul><li>Всё из тарифа «Сам», включая дорожную карту и пакет документов</li><li>Куратор проверяет задания по урокам</li><li>Чат с куратором для вопросов — 30 дней</li><li>Разбор вашего «одного листа» по реальному бизнесу — письменно</li></ul>
 <div class="pay">
 <a class="btn js-kaspi" data-i="1" href="https://pay.kaspi.kz/pay/txb8ume3" target="_blank" rel="noopener">Оплатить в Kaspi</a>
 <div class="sumHint">В Kaspi введите сумму: <b class="js-t1">…</b></div>
@@ -626,8 +689,8 @@ if (window.META_PIXEL) {
   const rowsL = document.querySelectorAll(".lrow");
   const pick = (i, play) => {
     rowsL.forEach(r => r.setAttribute("aria-current", +r.dataset.i === i ? "true" : "false"));
-    document.getElementById("pnow").textContent = "Урок " + (i + 1) + " · " + rowsL[i].querySelector(".lt").textContent;
-    document.getElementById("pword").textContent = "Урок " + (i + 1);
+    document.getElementById("pnow").textContent = "Видео " + (i + 1) + " · " + rowsL[i].querySelector(".lt").textContent;
+    document.getElementById("pword").textContent = "Видео " + (i + 1);
     const src = LESSONS[i].src;
     if (src) { lp.hidden = false; ph.hidden = true; if (lp.getAttribute("src") !== src) { lp.poster = LESSONS[i].poster || ""; lp.src = src; } if (play) lp.play().catch(() => {}); }
     else { lp.pause(); lp.hidden = true; ph.hidden = false; }
