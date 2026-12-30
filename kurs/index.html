@@ -75,6 +75,16 @@ p{margin:0}
 .step{display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start}
 .num{width:52px;height:52px;border-radius:14px;background:var(--yellow);color:var(--ink);font-weight:800;font-size:26px;display:grid;place-items:center}
 .step p{margin-top:8px}
+/* why now, roadmap */
+.why p{color:var(--mutedD);margin:14px 0 0;max-width:62ch}
+.whyStat{margin:24px 0 10px;border-left:4px solid var(--yellow);padding:6px 0 6px 18px}
+.whyStat b{display:block;font-size:26px;line-height:1.2;color:#fff}
+.whyStat span{display:block;margin-top:6px;font-size:13px;color:var(--mutedD)}
+.road{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:12px}
+.road li{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:center;background:#fff;border-radius:16px;padding:14px 16px}
+.road .rn{width:40px;height:40px;border-radius:12px;background:var(--yellow);font-weight:800;display:grid;place-items:center}
+.road small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.calcH{margin-top:56px}
 /* 4 calculator */
 .calc{margin-top:28px;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 10px 40px rgba(13,18,34,.08)}
 .calcIn{padding:22px}
@@ -216,6 +226,8 @@ footer a{color:#fff}
   .video{margin-top:0}
   .hero .btn{display:inline-flex;min-width:340px}
   .points{grid-template-columns:repeat(3,1fr);gap:30px}
+  .road{grid-template-columns:1fr 1fr}
+  .whyStat b{font-size:34px}
   .steps{grid-template-columns:1fr 1fr;gap:34px 48px}
   .calc{display:grid;grid-template-columns:1.2fr 1fr;max-width:900px}
   .calcIn,.res{padding:32px}
@@ -344,6 +356,17 @@ if (window.META_PIXEL) {
 </div>
 </section>
 
+<!-- 1c. Почему сейчас (Елена 30.12) -->
+<section class="dark why">
+<div class="w">
+<h2>Почему <span class="yt">сейчас</span></h2>
+<div class="whyStat"><b>ИИ затронет почти 40 % рабочих мест в мире</b><span>МВФ, январь 2024</span></div>
+<p>Мир меняется быстрее, чем мы успеваем это заметить. Часть профессий сократят, часть исчезнет совсем.</p>
+<p>Поэтому думать о том, чем вы будете заниматься в 2027 году, нужно уже сейчас, а не когда придёт уведомление из отдела кадров.</p>
+<p>Если вы давно собирались учиться — вот ваш шанс. Новая профессия за месяц, и уже со второй недели вы начинаете искать первых клиентов.</p>
+</div>
+</section>
+
 <!-- 2. Проблема -->
 <section class="light">
 <div class="w">
@@ -373,10 +396,12 @@ if (window.META_PIXEL) {
 </div>
 </section>
 
-<!-- 4. Калькулятор -->
+<!-- 4. Что получите + калькулятор (Елена 30.12) -->
 <section class="light">
 <div class="w">
-<h2>Сколько можно зарабатывать?</h2>
+<h2>Что получите: <span class="hl">дорожная карта</span></h2>
+<ol class="road"><li><span class="rn">1</span><div>Где брать клиентов и как их привлекать.</div></li><li><span class="rn">2</span><div>Как работать с клиентом: первая встреча, цифры, первые решения.</div></li><li><span class="rn">3</span><div>Как вести клиента несколько месяцев, а не один разговор.</div></li><li><span class="rn">4</span><div>Как быть постоянно занятым с 3–5 компаниями.</div></li><li><span class="rn">5</span><div>Как планировать свой доход.</div></li><li><span class="rn">6</span><div>Как прийти к финансовой независимости. <small>Пример расчёта, не гарантия — ниже.</small></div></li><li><span class="rn">7</span><div>Как самому планировать своё будущее и расти дальше.</div></li></ol>
+<h2 class="calcH">Сколько можно зарабатывать?</h2>
 <p class="sub">С одного клиента — от 300 000 до 500 000 ₸ в месяц. Выберите, сколько клиентов хотите вести и сколько берёте с каждого.</p>
 <div class="calc">
 <div class="calcIn">
