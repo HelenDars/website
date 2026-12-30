@@ -161,7 +161,10 @@ input[type=range]{width:100%;margin:16px 0 4px;accent-color:var(--ink);height:28
 .tier li{position:relative;padding-left:26px;font-size:15px}
 .tier li:before{content:"";position:absolute;left:2px;top:6px;width:11px;height:6px;border-left:3px solid #e0b300;border-bottom:3px solid #e0b300;transform:rotate(-45deg)}
 .tier .btn2{display:block;margin-top:10px;text-align:center;border:1.5px solid #d7dae2;border-radius:16px;padding:13px 16px;font-weight:700;text-decoration:none;color:var(--ink)}
-.tier .btn2[hidden]{display:none}
+.tier .pay{margin-top:auto}
+.sumHint{margin-top:12px;background:#fff6d1;border-radius:14px;padding:12px 14px;font-size:15px;text-align:center}
+.sumHint b{display:block;font-size:26px;font-weight:800;letter-spacing:-.02em;margin-top:2px}
+.tier p.after{font-size:14px;margin:14px 0 0;color:var(--muted)}
 .pnote{color:var(--mutedD);font-size:13px;margin-top:18px}
 @media (min-width:960px){.tiers{grid-template-columns:repeat(3,1fr)}}
 .lessons{padding:44px 0}
@@ -489,27 +492,39 @@ if (window.META_PIXEL) {
 <div class="tp"><span class="js-t0">…</span><span class="old js-o0"></span></div>
 <p>Проходите в своём темпе.</p>
 <ul><li>6 видеоуроков в записи</li><li>Дорожная карта по ведению бизнеса клиента и пакет документов: договор с владельцем, анкета бизнеса, карта потерь, отчёт на одном листе, план на 5 недель, акт, расчёт цены</li><li>Материалы: таблица денег бизнеса, лист для встречи с владельцем, тексты первых сообщений</li><li>3 ИИ-помощника: проверка цифр, отчёт владельцу, подготовка к встрече</li><li>Сертификат в конце курса</li></ul>
-<a class="btn js-tier" data-i="0" href="#price">Выбрать «Сам»</a>
-<a class="btn2 js-kaspi" data-i="0" href="#price" hidden>Оплатить в Kaspi</a>
+<div class="pay">
+<a class="btn js-kaspi" data-i="0" href="https://pay.kaspi.kz/pay/txb8ume3" target="_blank" rel="noopener">Оплатить в Kaspi</a>
+<div class="sumHint">В Kaspi введите сумму: <b class="js-t0">…</b></div>
+<p class="after">После оплаты напишите нам в WhatsApp — пришлём доступ к курсу.</p>
+<a class="btn2 js-paid" data-i="0" href="#price">Написать в WhatsApp</a>
+</div>
 </div>
 <div class="tier hot">
 <h3>С куратором</h3>
 <div class="tp"><span class="js-t1">…</span><span class="old js-o1"></span></div>
 <p>Куратор ведёт вас все 30 дней.</p>
 <ul><li>Всё из тарифа «Сам», включая дорожную карту и пакет документов</li><li>Куратор проверяет задание по каждому уроку — 6 проверок</li><li>Чат с куратором для вопросов — 30 дней</li><li>Разбор вашего «одного листа» по реальному бизнесу — письменно</li></ul>
-<a class="btn js-tier" data-i="1" href="#price">Выбрать «С куратором»</a>
-<a class="btn2 js-kaspi" data-i="1" href="#price" hidden>Оплатить в Kaspi</a>
+<div class="pay">
+<a class="btn js-kaspi" data-i="1" href="https://pay.kaspi.kz/pay/txb8ume3" target="_blank" rel="noopener">Оплатить в Kaspi</a>
+<div class="sumHint">В Kaspi введите сумму: <b class="js-t1">…</b></div>
+<p class="after">После оплаты напишите нам в WhatsApp — пришлём доступ к курсу.</p>
+<a class="btn2 js-paid" data-i="1" href="#price">Написать в WhatsApp</a>
+</div>
 </div>
 <div class="tier">
 <h3>Лично с Еленой</h3>
 <div class="tp"><span class="js-t2">…</span><span class="old js-o2"></span></div>
 <p>Ваш первый клиент — вместе с Еленой.</p>
 <ul><li>Всё из курса, включая дорожную карту и пакет документов</li><li>Задания проверяет Елена</li><li>3 встречи с Еленой в Zoom по 60 минут: ваш первый клиент, его цифры, ваша цена и договор</li><li>60 дней поддержки в WhatsApp после курса</li><li>Не больше 5 человек в месяц</li></ul>
-<a class="btn js-tier" data-i="2" href="#price">Выбрать «Лично с Еленой»</a>
-<a class="btn2 js-kaspi" data-i="2" href="#price" hidden>Оплатить в Kaspi</a>
+<div class="pay">
+<a class="btn js-kaspi" data-i="2" href="https://pay.kaspi.kz/pay/txb8ume3" target="_blank" rel="noopener">Оплатить в Kaspi</a>
+<div class="sumHint">В Kaspi введите сумму: <b class="js-t2">…</b></div>
+<p class="after">После оплаты напишите нам в WhatsApp — пришлём доступ к курсу.</p>
+<a class="btn2 js-paid" data-i="2" href="#price">Написать в WhatsApp</a>
 </div>
 </div>
-<p class="pnote">После нажатия откроется WhatsApp с готовым сообщением — останется нажать «Отправить». Вопросы — там же: <a href="https://api.whatsapp.com/send?phone=77022681777&amp;text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A3%20%D0%BC%D0%B5%D0%BD%D1%8F%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%20%D0%BE%20%D0%BA%D1%83%D1%80%D1%81%D0%B5%20%C2%AB%D0%92%D0%BD%D0%B5%D1%88%D0%BD%D0%B8%D0%B9%20%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%20%D0%BF%D0%BE%20%D1%80%D0%B0%D0%B7%D0%B2%D0%B8%D1%82%D0%B8%D1%8E%C2%BB." target="_blank" rel="noopener">+7 702 268 17 77</a>.</p>
+</div>
+<p class="pnote">Оплата через Kaspi на ТОО «Helen Dars». Вопросы — в WhatsApp: <a href="https://api.whatsapp.com/send?phone=77022681777&amp;text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A3%20%D0%BC%D0%B5%D0%BD%D1%8F%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%20%D0%BE%20%D0%BA%D1%83%D1%80%D1%81%D0%B5%20%C2%AB%D0%92%D0%BD%D0%B5%D1%88%D0%BD%D0%B8%D0%B9%20%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%20%D0%BF%D0%BE%20%D1%80%D0%B0%D0%B7%D0%B2%D0%B8%D1%82%D0%B8%D1%8E%C2%BB." target="_blank" rel="noopener">+7 702 268 17 77</a>.</p>
 </div>
 </section>
 
@@ -537,9 +552,9 @@ if (window.META_PIXEL) {
 {
   // tariffs and personal 6-hour discount timer, kept in this browser (Елена 30.12)
   const TIERS = [
-    {name: "Сам", price: 39900, full: 79800, kaspi: "", kaspiFull: ""},
-    {name: "С куратором", price: 75000, full: 150000, kaspi: "", kaspiFull: ""},
-    {name: "Лично с Еленой", price: 350000, full: 700000, kaspi: "", kaspiFull: ""}
+    {name: "Сам", price: 39900, full: 79800},
+    {name: "С куратором", price: 75000, full: 150000},
+    {name: "Лично с Еленой", price: 350000, full: 700000}
   ];
   const money = n => n.toLocaleString("ru-RU").replace(/\s/g, "\u00a0") + "\u00a0₸";
   const KEY = "kursDiscountDeadline", SPAN = 6 * 3600 * 1000;
@@ -552,15 +567,11 @@ if (window.META_PIXEL) {
       document.querySelectorAll(".js-t" + i).forEach(e => { e.textContent = money(now); });
       document.querySelectorAll(".js-o" + i).forEach(e => { e.textContent = expired ? "" : money(t.full); });
       if (i === 0) document.querySelectorAll(".js-p0").forEach(e => { e.textContent = money(now); });
-      document.querySelectorAll('.js-tier[data-i="' + i + '"]').forEach(a => {
-        a.href = "https://api.whatsapp.com/send?phone=77022681777&text=" + encodeURIComponent("Хочу курс, тариф «" + t.name + "» за " + money(now).replace(/\u00a0/g, " "));
+      // one Kaspi Pay link for all tariffs (ТОО «Helen Dars», Елена 30.12): the buyer types the amount shown on the page
+      document.querySelectorAll('.js-kaspi[data-i="' + i + '"]').forEach(a => { a.dataset.value = now; });
+      document.querySelectorAll('.js-paid[data-i="' + i + '"]').forEach(a => {
+        a.href = "https://api.whatsapp.com/send?phone=77022681777&text=" + encodeURIComponent("Оплатил(а) курс, тариф «" + t.name + "», " + money(now).replace(/\u00a0/g, " "));
         a.target = "_blank"; a.rel = "noopener";
-        a.dataset.value = now;
-      });
-      // Kaspi Pay link (ТОО «Helen Dars»): discounted link during the timer, full-price link after; hidden while empty
-      const k = expired ? t.kaspiFull : t.kaspi;
-      document.querySelectorAll('.js-kaspi[data-i="' + i + '"]').forEach(a => {
-        a.hidden = !k; if (k) { a.href = k; a.target = "_blank"; a.rel = "noopener"; a.dataset.value = now; }
       });
     });
   };
@@ -580,7 +591,7 @@ if (window.META_PIXEL) {
     document.querySelectorAll(".js-hms").forEach(e => { e.textContent = hh + ":" + mm + ":" + ss; });
   };
   setPrices(false);
-  document.querySelectorAll(".js-tier, .js-kaspi").forEach(a => a.addEventListener("click", () => {
+  document.querySelectorAll(".js-kaspi").forEach(a => a.addEventListener("click", () => {
     if (window.fbq) fbq("track", "InitiateCheckout", {value: +a.dataset.value, currency: "KZT", content_name: TIERS[+a.dataset.i].name});
   }));
   // Contact: every click that opens WhatsApp (tariff buttons while there is no payment link, and the questions link)
