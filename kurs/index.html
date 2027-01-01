@@ -290,6 +290,11 @@ footer a{color:#fff}
 @media (max-width:480px){.btn .js-f0{display:none}}
 .sub2x{color:var(--muted);margin:14px 0 0;max-width:62ch}
 .aiLine{margin:22px 0 0;font-size:24px;line-height:1.35;font-weight:800;color:var(--ink)}
+.consent{display:flex;gap:10px;align-items:flex-start;margin-top:22px;color:#fff;font-size:15px;cursor:pointer;max-width:70ch}
+.consent input{width:22px;height:22px;margin:1px 0 0;flex:none;accent-color:var(--yellow)}
+.consent a{color:var(--yellow)}
+.consentHint{color:#ffb4a8;font-size:14px;margin:8px 0 0}
+.js-kaspi[aria-disabled="true"]{opacity:.55}
 </style>
 <script type="application/ld+json">
 {
@@ -317,9 +322,6 @@ footer a{color:#fff}
    "description": "25 лет в строительном бизнесе. С 2012 года работает над чистой прибылью компаний и заводов. Ментор ICF EBRD, финансист для малого и среднего бизнеса, антикризисный менеджер.",
    "sameAs": ["https://www.instagram.com/helen.dars.group/", "https://www.tiktok.com/@helen.dars", "https://t.me/Helen_Dars"]
   },
-  {"@type": "VideoObject", "name": "Ознакомительное видео 1. Двадцать советов: кто такой внешний директор по развитию", "description": "Ознакомительное видео 1 к курсу «Внешний директор по развитию» Елены Дарс: Двадцать советов: кто такой внешний директор по развитию.", "thumbnailUrl": "https://helendars.kz/video/urok1.jpg", "contentUrl": "https://helendars.kz/video/urok1.mp4", "uploadDate": "2026-12-30", "duration": "PT1M12S", "inLanguage": "ru"},
-  {"@type": "VideoObject", "name": "Ознакомительное видео 3. Один лист: что сказать на первой встрече", "description": "Ознакомительное видео 3 к курсу «Внешний директор по развитию» Елены Дарс: Один лист: что сказать на первой встрече.", "thumbnailUrl": "https://helendars.kz/video/urok3.jpg", "contentUrl": "https://helendars.kz/video/urok3.mp4", "uploadDate": "2026-12-30", "duration": "PT0M58S", "inLanguage": "ru"},
-  {"@type": "VideoObject", "name": "Ознакомительное видео 4. Почему владелец платит каждый месяц", "description": "Ознакомительное видео 4 к курсу «Внешний директор по развитию» Елены Дарс: Почему владелец платит каждый месяц.", "thumbnailUrl": "https://helendars.kz/video/urok4.jpg", "contentUrl": "https://helendars.kz/video/urok4.mp4", "uploadDate": "2026-12-30", "duration": "PT0M51S", "inLanguage": "ru"},
   {
    "@type": "FAQPage",
    "mainEntity": [
@@ -366,13 +368,12 @@ if (window.META_PIXEL) {
 </div>
 <div class="video photo">
 <img src="/img/elena-dars.webp" width="800" height="1200" alt="Елена Дарс" decoding="async">
-<span class="soon">Видео о курсе — скоро</span>
 </div>
 </div>
 </section>
 
 <!-- 1b. Уроки: плеер 16:9 в блоке страницы -->
-<section class="light lessons" id="lessons">
+<section class="light lessons" id="lessons" hidden>
 <div class="w">
 <h2>Ознакомительные видео</h2>
 <p class="sub">Короткие видео о профессии — прямо здесь, на странице. Это знакомство, а не сам курс: в курсе 30 уроков по 10–15 минут.</p>
@@ -450,7 +451,7 @@ if (window.META_PIXEL) {
 <section class="white">
 <div class="w">
 <h2>ИИ — ваш <span class="hl">главный инструмент</span></h2>
-<p class="sub2x">За вечер ИИ разберёт таблицы продаж, выписки и переписки, всё посчитает и найдёт расхождения. Раньше на это уходила неделя работы финансиста.</p>
+<p class="sub2x">За вечер ИИ разберёт таблицы продаж, выписки и переписки, всё посчитает и найдёт расхождения. Раньше на это уходили дни ручной работы.</p>
 <p class="sub2x">А дальше начинается то, что не сделает ни одна программа: вы садитесь с владельцем, объясняете, что эти цифры значат для его денег, и доводите решение до результата.</p>
 <p class="aiLine">ИИ считает. <span class="hl">Вы отвечаете за деньги владельца.</span></p>
 </div>
@@ -574,6 +575,8 @@ if (window.META_PIXEL) {
 <h2>Выберите <span class="yt">свой тариф</span></h2>
 <p class="psub">Старт 20 января 2027. Курс — 30 дней, в конце — сертификат.</p>
 <div class="timer presale"><div class="t">Скидка 30% — до 20 января включительно. С 21 января — полная цена.</div></div>
+<label class="consent"><input type="checkbox" id="consent"> <span>Я принимаю условия <a class="js-oferta" data-href="/kurs/oferta/">оферты</a> и даю <a class="js-pd" data-href="/kurs/oferta/#pd">согласие на обработку персональных данных</a></span></label>
+<p class="consentHint" id="consentHint" hidden>Отметьте согласие выше, чтобы перейти к оплате.</p>
 <div class="tiers">
 <div class="tier">
 <h3>Базовый</h3>
@@ -671,6 +674,19 @@ if (window.META_PIXEL) {
   };
   if (!presale) document.body.classList.add("expired");
   setPrices(!presale);
+  // offer page link: set OFERTA_READY = true after Elena's «да» and /kurs/oferta/ is published
+  const OFERTA_READY = false;
+  if (OFERTA_READY) document.querySelectorAll(".js-oferta,.js-pd").forEach(a => { a.href = a.dataset.href; a.target = "_blank"; a.rel = "noopener"; });
+  // consent: Kaspi buttons work only after the checkbox (lawyer's requirement); offer page — after Elena's «да»
+  const cb = document.getElementById("consent"), hint = document.getElementById("consentHint");
+  const syncConsent = () => document.querySelectorAll(".js-kaspi").forEach(a => a.setAttribute("aria-disabled", cb.checked ? "false" : "true"));
+  if (cb) {
+    cb.addEventListener("change", () => { syncConsent(); if (cb.checked) hint.hidden = true; });
+    syncConsent();
+    document.querySelectorAll(".js-kaspi").forEach(a => a.addEventListener("click", ev => {
+      if (!cb.checked) { ev.preventDefault(); ev.stopImmediatePropagation(); hint.hidden = false; cb.focus(); }
+    }, true));
+  }
   document.querySelectorAll(".js-kaspi").forEach(a => a.addEventListener("click", () => {
     if (window.fbq) fbq("track", "InitiateCheckout", {value: +a.dataset.value, currency: "KZT", content_name: TIERS[+a.dataset.i].name});
   }));
