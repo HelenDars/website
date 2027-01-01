@@ -290,7 +290,7 @@ footer a{color:#fff}
    "author": {"@id": "https://helendars.kz/#person"},
    "image": "https://helendars.kz/og-kurs.jpg",
    "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "online", "description": "Онлайн, в записи: 30 уроков по 10–15 минут, 30 дней, старт 15 января 2027"},
-   "offers": [{"@type": "Offer", "name": "Сам", "price": "39900", "priceCurrency": "KZT", "category": "Paid", "availability": "https://schema.org/InStock", "url": "https://helendars.kz/kurs/#price"}, {"@type": "Offer", "name": "С куратором", "price": "74950", "priceCurrency": "KZT", "category": "Paid", "availability": "https://schema.org/InStock", "url": "https://helendars.kz/kurs/#price"}, {"@type": "Offer", "name": "Лично с Еленой", "price": "349950", "priceCurrency": "KZT", "category": "Paid", "availability": "https://schema.org/InStock", "url": "https://helendars.kz/kurs/#price"}]
+   "offers": [{"@type": "Offer", "name": "Базовый", "price": "80900", "priceCurrency": "KZT", "category": "Paid", "availability": "https://schema.org/InStock", "url": "https://helendars.kz/kurs/#price"}, {"@type": "Offer", "name": "С группой и проверкой", "price": "173900", "priceCurrency": "KZT", "category": "Paid", "availability": "https://schema.org/InStock", "url": "https://helendars.kz/kurs/#price"}, {"@type": "Offer", "name": "Малая группа с Еленой", "price": "520900", "priceCurrency": "KZT", "category": "Paid", "availability": "https://schema.org/InStock", "url": "https://helendars.kz/kurs/#price"}]
   },
   {
    "@type": "Person",
@@ -554,7 +554,7 @@ if (window.META_PIXEL) {
 <div class="timer"><div class="t">Ваша персональная скидка 50 % на все тарифы. Действует ещё</div><div class="plates" aria-live="off"><div><b class="js-h">06</b><span>ч</span></div><div><b class="js-m">00</b><span>мин</span></div><div><b class="js-s">00</b><span>сек</span></div></div><div class="t">Потом — полные цены</div></div>
 <div class="tiers">
 <div class="tier">
-<h3>Сам</h3>
+<h3>Базовый</h3>
 <div class="tp"><span class="js-t0">…</span><span class="old js-o0"></span></div>
 <p>Проходите в своём темпе.</p>
 <ul><li>30 уроков в записи по 10–15 минут</li><li>Дорожная карта по ведению бизнеса клиента и пакет документов: договор с владельцем, анкета бизнеса, карта потерь, отчёт на одном листе, план на 5 недель, акт, расчёт цены</li><li>Материалы: таблица денег бизнеса, лист для встречи с владельцем, тексты первых сообщений</li><li>3 ИИ-помощника: проверка цифр, отчёт владельцу, подготовка к встрече</li><li>Сертификат в конце курса</li></ul>
@@ -567,10 +567,10 @@ if (window.META_PIXEL) {
 </div>
 </div>
 <div class="tier hot">
-<h3>С куратором</h3>
+<h3>С группой и проверкой</h3>
 <div class="tp"><span class="js-t1">…</span><span class="old js-o1"></span></div>
 <p>Куратор ведёт вас все 30 дней.</p>
-<ul><li>Всё из тарифа «Сам», включая дорожную карту и пакет документов</li><li>Куратор проверяет задания по урокам</li><li>Чат с куратором для вопросов — 30 дней</li><li>Разбор вашего «одного листа» по реальному бизнесу — письменно</li></ul>
+<ul><li>Всё из тарифа «Базовый», включая дорожную карту и пакет документов</li><li>Куратор проверяет задания по урокам</li><li>Чат с куратором для вопросов — 30 дней</li><li>Разбор вашего «одного листа» по реальному бизнесу — письменно</li></ul>
 <div class="pay">
 <a class="btn js-kaspi" data-i="1" href="https://pay.kaspi.kz/pay/txb8ume3" target="_blank" rel="noopener">Оплатить в Kaspi</a>
 <div class="sumHint">В Kaspi введите сумму: <b class="js-t1">…</b></div>
@@ -580,7 +580,7 @@ if (window.META_PIXEL) {
 </div>
 </div>
 <div class="tier">
-<h3>Лично с Еленой</h3>
+<h3>Малая группа с Еленой</h3>
 <div class="tp"><span class="js-t2">…</span><span class="old js-o2"></span></div>
 <p>Раз в неделю — встреча с Еленой в Zoom.</p>
 <ul><li>Всё из курса, включая дорожную карту и пакет документов</li><li>4 встречи с Еленой в Zoom — раз в неделю</li><li>Работа в малых группах</li><li>Разбор продукта и стратегии каждого ученика</li></ul>
@@ -621,11 +621,13 @@ if (window.META_PIXEL) {
 {
   // tariffs and personal 6-hour discount timer, kept in this browser (Елена 30.12)
   const TIERS = [
-    {name: "Сам", price: 39900, full: 79800},
-    {name: "С куратором", price: 74950, full: 149900},
-    {name: "Лично с Еленой", price: 349950, full: 699900}
+    {name: "Базовый", price: 80900, full: 80900},
+    {name: "С группой и проверкой", price: 173900, full: 173900},
+    {name: "Малая группа с Еленой", price: 520900, full: 520900}
   ];
   const money = n => n.toLocaleString("ru-RU").replace(/\s/g, "\u00a0") + "\u00a0₸";
+  // DISCOUNT = false: no timer and no struck-through price (Елена 01.01: цены 80 900 / 173 900 / 520 900, рассрочка в цене)
+  const DISCOUNT = false;
   const KEY = "kursDiscountDeadline", SPAN = 6 * 3600 * 1000;
   let end = 0;
   try { end = +localStorage.getItem(KEY) || 0; if (!end) { end = Date.now() + SPAN; localStorage.setItem(KEY, String(end)); } }
@@ -660,7 +662,8 @@ if (window.META_PIXEL) {
     document.querySelectorAll(".js-s").forEach(e => { e.textContent = ss; });
     document.querySelectorAll(".js-hms").forEach(e => { e.textContent = hh + ":" + mm + ":" + ss; });
   };
-  setPrices(false);
+  if (!DISCOUNT) document.body.classList.add("expired");
+  setPrices(!DISCOUNT);
   document.querySelectorAll(".js-kaspi").forEach(a => a.addEventListener("click", () => {
     if (window.fbq) fbq("track", "InitiateCheckout", {value: +a.dataset.value, currency: "KZT", content_name: TIERS[+a.dataset.i].name});
   }));
@@ -669,8 +672,8 @@ if (window.META_PIXEL) {
     const l = ev.target.closest('a[href*="api.whatsapp.com"]');
     if (l && window.fbq) fbq("track", "Contact");
   });
-  const timerId = setInterval(tick, 1000);
-  tick();
+  const timerId = DISCOUNT ? setInterval(tick, 1000) : 0;
+  if (DISCOUNT) tick();
   const y = document.getElementById("year"); if (y) y.textContent = new Date().getFullYear();
 
   // video player (lessons + hero card)
