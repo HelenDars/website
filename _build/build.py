@@ -158,7 +158,8 @@ def contact_section(page_name, sec_id="zayavka"):
 
 
 def footer():
-    courses = [(f"/{d}/", t) for d, t in (("kurs", "Курс «Внешний директор по развитию»"),)  # ИИ-интегратор не рекламируем в подвале (Елена 01.01) if os.path.exists(os.path.join(ROOT, d, "index.html"))]
+    # ИИ-интегратор в подвале не рекламируем (Елена 01.01)
+    courses = [(f"/{d}/", t) for d, t in (("kurs", "Курс «Внешний директор по развитию»"),) if os.path.exists(os.path.join(ROOT, d, "index.html"))]
     links = [(f"/{s['slug']}/", s["nav"]) for s in SERVICES] + [("/keisy/", "Кейсы")] + courses + [("/stati/", "Статьи"), ("/#faq", "Вопросы и ответы"), ("/#contact", "Контакты")]
     fl = "\n".join(f'<a href="{h}">{t}</a>' for h, t in links)
     return f"""<footer>
