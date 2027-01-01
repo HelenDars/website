@@ -16,7 +16,8 @@ def inline(t):
     t = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", t)
     t = re.sub(r"\[([^\]]+)\]", r'<mark class="todo">[\1]</mark>', t)
     t = re.sub(r"_{4,}", r'<mark class="todo">____</mark>', t)
-    t = re.sub(r"(?<![\w/.])(gov\.kz/[\w/.-]+|e-tutynushy\.kz)", r'<a href="https://\1" rel="noopener" target="_blank">\1</a>', t)
+    t = re.sub(r"(?<![\w/.])(gov\.kz/[\w/.-]+|e-tutynushy\.kz|t\.me/helendars_kurs_bot)", r'<a href="https://\1" rel="noopener" target="_blank">\1</a>', t)
+    t = t.replace("info@helendars.kz", '<a href="mailto:info@helendars.kz">info@helendars.kz</a>')
     return t
 
 def render(lines, pfx):

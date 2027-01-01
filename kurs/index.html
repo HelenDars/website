@@ -590,8 +590,8 @@ if (window.META_PIXEL) {
 <a class="btn js-kaspi" data-i="0" href="https://pay.kaspi.kz/pay/txb8ume3" target="_blank" rel="noopener">Оплатить в Kaspi</a>
 <div class="sumHint">В Kaspi введите сумму: <b class="js-t0">56 900 ₸</b></div>
 <p class="inst">Рассрочка Kaspi 0-0-12 — 12 месяцев без переплаты: <b class="js-m0">4 742 ₸</b> в месяц</p>
-<p class="after">После оплаты напишите нам в WhatsApp — пришлём доступ к курсу.</p>
-<a class="btn2 js-paid" data-i="0" href="#price">Написать в WhatsApp</a>
+<p class="after">После оплаты откройте бот курса в Telegram — он пришлёт доступ.</p>
+<a class="btn2 js-paid" data-i="0" href="#price">Открыть бот в Telegram</a>
 </div>
 </div>
 <div class="tier hot">
@@ -604,8 +604,8 @@ if (window.META_PIXEL) {
 <a class="btn js-kaspi" data-i="1" href="https://pay.kaspi.kz/pay/txb8ume3" target="_blank" rel="noopener">Оплатить в Kaspi</a>
 <div class="sumHint">В Kaspi введите сумму: <b class="js-t1">121 900 ₸</b></div>
 <p class="inst">Рассрочка Kaspi 0-0-12 — 12 месяцев без переплаты: <b class="js-m1">10 159 ₸</b> в месяц</p>
-<p class="after">После оплаты напишите нам в WhatsApp — пришлём доступ к курсу.</p>
-<a class="btn2 js-paid" data-i="1" href="#price">Написать в WhatsApp</a>
+<p class="after">После оплаты откройте бот курса в Telegram — он пришлёт доступ.</p>
+<a class="btn2 js-paid" data-i="1" href="#price">Открыть бот в Telegram</a>
 </div>
 </div>
 <div class="tier">
@@ -618,13 +618,13 @@ if (window.META_PIXEL) {
 <a class="btn js-kaspi" data-i="2" href="https://pay.kaspi.kz/pay/txb8ume3" target="_blank" rel="noopener">Оплатить в Kaspi</a>
 <div class="sumHint">В Kaspi введите сумму: <b class="js-t2">364 900 ₸</b></div>
 <p class="inst">Рассрочка Kaspi 0-0-12 — 12 месяцев без переплаты: <b class="js-m2">30 409 ₸</b> в месяц</p>
-<p class="after">После оплаты напишите нам в WhatsApp — пришлём доступ к курсу.</p>
-<a class="btn2 js-paid" data-i="2" href="#price">Написать в WhatsApp</a>
+<p class="after">После оплаты откройте бот курса в Telegram — он пришлёт доступ.</p>
+<a class="btn2 js-paid" data-i="2" href="#price">Открыть бот в Telegram</a>
 </div>
 </div>
 </div>
 <p class="pnote refund">Передумали до старта — вернём 100 %. Курс не подошёл в первые 2 дня и открыто не больше 2 уроков — тоже 100 %. Дальше — за вычетом открытых уроков и пакета шаблонов (10 % от цены «Базового»); неоказанные встречи и проверки вернём. Подробно — в <a class="js-oferta" data-href="/kurs/oferta/#vozvrat">оферте</a>.</p>
-<p class="pnote">Оплата через Kaspi на ТОО «Helen Dars». Вопросы — в WhatsApp: <a href="https://api.whatsapp.com/send?phone=77022681777&amp;text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A3%20%D0%BC%D0%B5%D0%BD%D1%8F%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%20%D0%BE%20%D0%BA%D1%83%D1%80%D1%81%D0%B5%20%C2%AB%D0%92%D0%BD%D0%B5%D1%88%D0%BD%D0%B8%D0%B9%20%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%20%D0%BF%D0%BE%20%D1%80%D0%B0%D0%B7%D0%B2%D0%B8%D1%82%D0%B8%D1%8E%C2%BB." target="_blank" rel="noopener">+7 702 268 17 77</a>.</p>
+<p class="pnote">Оплата через Kaspi на ТОО «Helen Dars». Вопросы — в Telegram: <a href="https://t.me/helendars_kurs_bot?start=vdr_q" target="_blank" rel="noopener">@helendars_kurs_bot</a>.</p>
 </div>
 </section>
 
@@ -639,7 +639,7 @@ if (window.META_PIXEL) {
 </main>
 
 <footer>
-<div class="w">© <span id="year">2027</span> Елена Дарс · <a href="/">helendars.kz</a> · WhatsApp +7 702 268 17 77</div>
+<div class="w">© <span id="year">2027</span> Елена Дарс · <a href="/">helendars.kz</a> · Telegram <a href="https://t.me/helendars_kurs_bot">@helendars_kurs_bot</a></div>
 </footer>
 
 <div class="vmodal" id="vmodal" hidden>
@@ -670,7 +670,7 @@ if (window.META_PIXEL) {
       // one Kaspi Pay link for all tariffs (ТОО «Helen Dars», Елена 30.12): the buyer types the amount shown on the page
       document.querySelectorAll('.js-kaspi[data-i="' + i + '"]').forEach(a => { a.dataset.value = now; });
       document.querySelectorAll('.js-paid[data-i="' + i + '"]').forEach(a => {
-        a.href = "https://api.whatsapp.com/send?phone=77022681777&text=" + encodeURIComponent("Оплатил(а) курс, тариф «" + t.name + "», " + money(now).replace(/\u00a0/g, " "));
+        a.href = "https://t.me/helendars_kurs_bot?start=vdr_" + i;
         a.target = "_blank"; a.rel = "noopener";
       });
     });
@@ -693,9 +693,9 @@ if (window.META_PIXEL) {
   document.querySelectorAll(".js-kaspi").forEach(a => a.addEventListener("click", () => {
     if (window.fbq) fbq("track", "InitiateCheckout", {value: +a.dataset.value, currency: "KZT", content_name: TIERS[+a.dataset.i].name});
   }));
-  // Contact: every click that opens WhatsApp (tariff buttons while there is no payment link, and the questions link)
+  // Contact: every click that opens the course bot in Telegram (tariff buttons after payment and the questions link)
   document.addEventListener("click", ev => {
-    const l = ev.target.closest('a[href*="api.whatsapp.com"]');
+    const l = ev.target.closest('a[href*="t.me/helendars_kurs_bot"]');
     if (l && window.fbq) fbq("track", "Contact");
   });
   const y = document.getElementById("year"); if (y) y.textContent = new Date().getFullYear();

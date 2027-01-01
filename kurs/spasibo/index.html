@@ -38,12 +38,12 @@ if (window.META_PIXEL) {
 <body>
 <div class="box">
 <h1>Спасибо, <span>оплата прошла</span></h1>
-<p>Курс «Внешний директор по развитию» стартует 20 января 2027 года. Напишите в WhatsApp, чтобы получить доступ: сообщение уже готово.</p>
-<a class="btn" id="wa" href="https://api.whatsapp.com/send?phone=77022681777&amp;text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%AF%20%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D0%BB%28%D0%B0%29%20%D0%BA%D1%83%D1%80%D1%81.%20%D0%9A%D0%B0%D0%BA%20%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C%20%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%3F" target="_blank" rel="noopener">Написать в WhatsApp</a>
+<p>Курс «Внешний директор по развитию» стартует 20 января 2027 года. Откройте бот курса в Telegram — он пришлёт доступ.</p>
+<a class="btn" id="wa" href="https://t.me/helendars_kurs_bot?start=vdr_paid" target="_blank" rel="noopener">Открыть бот в Telegram</a>
 <a class="back" href="/kurs/">Вернуться на страницу курса</a>
 </div>
 <script>
-if (tier) document.getElementById("wa").href = "https://api.whatsapp.com/send?phone=77022681777&text=" + encodeURIComponent("Здравствуйте! Я оплатил(а) курс, тариф «" + tier[0] + "». Как получить доступ?");
+if (tier) document.getElementById("wa").href = "https://t.me/helendars_kurs_bot?start=vdr_" + {sam: 0, kurator: 1, lichno: 2}[q.get("t")];
 </script>
 </body>
 </html>
