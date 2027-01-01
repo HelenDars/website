@@ -188,6 +188,8 @@ input[type=range]{width:100%;margin:16px 0 4px;accent-color:var(--ink);height:28
 .tier .pay{margin-top:auto}
 .sumHint{margin-top:12px;background:#fff6d1;border-radius:14px;padding:12px 14px;font-size:15px;text-align:center}
 .sumHint b{display:block;font-size:26px;font-weight:800;letter-spacing:-.02em;margin-top:2px}
+.tier p.inst{font-size:14px;margin:10px 0 0;color:var(--ink);text-align:center}
+.tier p.inst b{white-space:nowrap}
 .tier p.after{font-size:14px;margin:14px 0 0;color:var(--muted)}
 .pnote{color:var(--mutedD);font-size:13px;margin-top:18px}
 @media (min-width:960px){.tiers{grid-template-columns:repeat(3,1fr)}}
@@ -559,6 +561,7 @@ if (window.META_PIXEL) {
 <div class="pay">
 <a class="btn js-kaspi" data-i="0" href="https://pay.kaspi.kz/pay/txb8ume3" target="_blank" rel="noopener">Оплатить в Kaspi</a>
 <div class="sumHint">В Kaspi введите сумму: <b class="js-t0">…</b></div>
+<p class="inst">Рассрочка Kaspi 0-0-12 — 12 месяцев без переплаты: <b class="js-m0">…</b> в месяц</p>
 <p class="after">После оплаты напишите нам в WhatsApp — пришлём доступ к курсу.</p>
 <a class="btn2 js-paid" data-i="0" href="#price">Написать в WhatsApp</a>
 </div>
@@ -571,6 +574,7 @@ if (window.META_PIXEL) {
 <div class="pay">
 <a class="btn js-kaspi" data-i="1" href="https://pay.kaspi.kz/pay/txb8ume3" target="_blank" rel="noopener">Оплатить в Kaspi</a>
 <div class="sumHint">В Kaspi введите сумму: <b class="js-t1">…</b></div>
+<p class="inst">Рассрочка Kaspi 0-0-12 — 12 месяцев без переплаты: <b class="js-m1">…</b> в месяц</p>
 <p class="after">После оплаты напишите нам в WhatsApp — пришлём доступ к курсу.</p>
 <a class="btn2 js-paid" data-i="1" href="#price">Написать в WhatsApp</a>
 </div>
@@ -583,6 +587,7 @@ if (window.META_PIXEL) {
 <div class="pay">
 <a class="btn js-kaspi" data-i="2" href="https://pay.kaspi.kz/pay/txb8ume3" target="_blank" rel="noopener">Оплатить в Kaspi</a>
 <div class="sumHint">В Kaspi введите сумму: <b class="js-t2">…</b></div>
+<p class="inst">Рассрочка Kaspi 0-0-12 — 12 месяцев без переплаты: <b class="js-m2">…</b> в месяц</p>
 <p class="after">После оплаты напишите нам в WhatsApp — пришлём доступ к курсу.</p>
 <a class="btn2 js-paid" data-i="2" href="#price">Написать в WhatsApp</a>
 </div>
@@ -629,6 +634,7 @@ if (window.META_PIXEL) {
     TIERS.forEach((t, i) => {
       const now = expired ? t.full : t.price;
       document.querySelectorAll(".js-t" + i).forEach(e => { e.textContent = money(now); });
+      document.querySelectorAll(".js-m" + i).forEach(e => { e.textContent = money(Math.ceil(now / 12)); });
       document.querySelectorAll(".js-o" + i).forEach(e => { e.textContent = expired ? "" : money(t.full); });
       if (i === 0) document.querySelectorAll(".js-p0").forEach(e => { e.textContent = money(now); });
       // one Kaspi Pay link for all tariffs (ТОО «Helen Dars», Елена 30.12): the buyer types the amount shown on the page
