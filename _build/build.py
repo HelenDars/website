@@ -159,7 +159,7 @@ def contact_section(page_name, sec_id="zayavka"):
 
 def footer():
     courses = [(f"/{d}/", t) for d, t in (("kurs", "Курс «Внешний директор по развитию»"), ("ii-integrator", "Курс «ИИ-интегратор»")) if os.path.exists(os.path.join(ROOT, d, "index.html"))]
-    links = [(f"/{s['slug']}/", s["nav"]) for s in SERVICES] + [("/keisy/", "Кейсы")] + courses + [("/stati/", "Статьи"), ("/#faq", "Вопросы и ответы"), ("/#contact", "Контакты")]
+    links = [(f"/{s['slug']}/", s["nav"]) for s in SERVICES] + [("/keisy/", "Кейсы")] + courses + ([("/stati/", "Статьи")] if articles.load() else []) + [("/#faq", "Вопросы и ответы"), ("/#contact", "Контакты")]
     fl = "\n".join(f'<a href="{h}">{t}</a>' for h, t in links)
     return f"""<footer>
 <div class="wrap">
