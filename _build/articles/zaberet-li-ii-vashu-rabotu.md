@@ -1,5 +1,5 @@
 ---
-title: "ИИ заменил в Klarna работу 700 человек. 3 признака, что ваша работа следующая"
+title: "Заберёт ли ИИ вашу работу: 3 признака, что она следующая"
 description: "ИИ вытесняет не профессии, а повторяющиеся задачи. Три признака, по которым видно, что вашу работу заберёт программа, и что делать, если совпало два."
 slug: zaberet-li-ii-vashu-rabotu
 keywords:
@@ -10,11 +10,11 @@ keywords:
   - сменить профессию
 ---
 
-# ИИ заменил в Klarna работу 700 человек. 3 признака, что ваша работа следующая
+# Заберёт ли ИИ вашу работу: 3 признака, что она следующая
 
-В феврале 2024 года шведская финансовая компания Klarna объявила: её ИИ-помощник за первый месяц провёл 2,3 миллиона разговоров с клиентами. Это две трети всех чатов со службой поддержки. По подсчёту компании, он делал работу 700 сотрудников поддержки.
+Шведская финансовая компания Klarna одной из первых отдала службу поддержки ИИ-помощнику — и одной из первых вернула туда людей.
 
-Через год с небольшим основатель Klarna Себастьян Семятковский признал в интервью Bloomberg, что погоня за экономией ударила по качеству обслуживания. И компания снова начала искать живых людей — для разговоров посложнее.
+Сначала, в феврале 2024 года, компания объявила: её ИИ-помощник за первый месяц провёл две трети всех чатов со службой поддержки и, по её подсчёту, делал работу 700 сотрудников. А в мае 2025 года основатель Klarna Себастьян Семятковский признал в интервью Bloomberg, что при перестройке поддержки компания слишком много думала о затратах и в итоге получила более низкое качество. Klarna снова начала нанимать живых сотрудников и пообещала клиентам, что с человеком можно будет поговорить всегда, когда они этого хотят.
 
 В этой истории весь ответ на вопрос «заберёт ли ИИ мою работу». Простые разговоры программа забрала и не отдала. Сложные вернулись к людям.
 
@@ -30,9 +30,7 @@ keywords:
 
 ## Кто уже в зоне риска?
 
-Всемирный экономический форум прогнозирует, что к 2030 году изменится 22 % всех рабочих мест, а почти 40 % навыков работников устареют или сильно изменятся. Быстрее всего, по ожиданиям работодателей, будут сокращаться операторы ввода данных, кассиры, секретари и администраторы, кассиры банков, почтовые служащие и, впервые, графические дизайнеры.
-
-Крупные компании уже действуют. В 2023 году глава IBM Арвинд Кришна сказал Bloomberg, что примерно 7 800 должностей в бэк-офисе — около 30 % из 26 тысяч ролей без контакта с клиентами — за пять лет может взять на себя ИИ. Увольнять никого не собирались: просто тех, кто уходит, перестают заменять новыми людьми.
+Всемирный экономический форум в докладе, вышедшем в декабре 2026 года, прогнозирует: к 2032 году изменится 40 % основных навыков работников, а ИИ будут применять в 79 % профессий. Быстрее всего, по ожиданиям работодателей, будут сокращаться кассиры, офисные администраторы, кладовщики, операторы ввода данных, сотрудники службы поддержки клиентов, а из новых — веб-разработчики и тестировщики программ.
 
 И вот факт, который стоит пересказать детям. Исследователи Стэнфорда Эрик Бриньолфсон, Бхарат Чандар и Руйю Чен изучили зарплатные данные крупнейшего американского расчётного сервиса ADP. У молодых работников 22–25 лет в профессиях, где ИИ сильнее всего забирает задачи, занятость примерно на 19 % ниже, чем если бы она росла вместе с остальными. У опытных коллег в тех же профессиях такого провала нет. Компании не увольняют — они просто меньше нанимают новичков на шаблонную работу.
 
@@ -58,7 +56,7 @@ keywords:
 
 В 2022 году у канадца Джейка Моффата умерла бабушка. Он спросил чат-бота Air Canada о скидке на такой перелёт, и бот ответил: покупайте билет, а скидку можно оформить задним числом в течение 90 дней. Моффат так и сделал. Авиакомпания в скидке отказала: правила на сайте говорили другое.
 
-Дело дошло до трибунала Британской Колумбии. Air Canada всерьёз доказывала, что не отвечает за слова своего бота. В феврале 2024 года трибунал с этим не согласился и обязал компанию заплатить.
+Дело дошло до трибунала Британской Колумбии (Канада). Air Canada всерьёз доказывала, что не отвечает за слова своего бота. В феврале 2024 года трибунал с этим не согласился и обязал компанию заплатить.
 
 Программа может ответить быстро. Отвечать за последствия она не может. Это по-прежнему работа человека.
 
@@ -88,9 +86,8 @@ keywords:
 
 ---
 Источники:
-- World Economic Forum, Future of Jobs Report 2025 — https://www.weforum.org/press/2025/01/future-of-jobs-report-2025-78-million-new-job-opportunities-by-2030-but-urgent-upskilling-needed-to-prepare-workforces/
-- Klarna, пресс-релиз 27.02.2024 «Klarna AI assistant handles two-thirds of customer service chats in its first month» — https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/ ; TechRadar — https://techradar.com/pro/europes-largest-fintech-firm-froze-recruitment-because-its-ai-assistant-is-so-good-klarnas-ai-bot-does-the-work-of-700-people-and-no-its-not-connected-to-the-layoff-of-700-employees-in-2022 ; возврат к живым сотрудникам: Entrepreneur — https://www.entrepreneur.com/business-news/klarna-ceo-reverses-course-by-hiring-more-humans-not-ai/491396 ; eMarketer — https://www.emarketer.com/content/klarna-backtracks-ai-customer-service-plans
+- World Economic Forum, Future of Jobs Report 2027, декабрь 2026, прогноз до 2032 — https://www.weforum.org/publications/the-future-of-jobs-report-2027/ ; пересказ: Personnel Today, 04.12.2026 — https://personneltoday.com/hr/future-of-jobs-report-2027-world-economic-forum ; DC Velocity, 08.12.2026 — https://www.dcvelocity.com/editorial/featured/report-ai-leads-the-forces-reshaping-work
+- Klarna, пресс-релиз 27.02.2024 «Klarna AI assistant handles two-thirds of customer service chats in its first month» — https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/ ; TechRadar — https://techradar.com/pro/europes-largest-fintech-firm-froze-recruitment-because-its-ai-assistant-is-so-good-klarnas-ai-bot-does-the-work-of-700-people-and-no-its-not-connected-to-the-layoff-of-700-employees-in-2022 ; возврат к живым сотрудникам (интервью Bloomberg, 08.05.2025 — https://www.bloomberg.com/news/articles/2025-05-08/klarna-turns-from-ai-to-real-person-customer-service): Entrepreneur, 09.05.2025 — https://www.entrepreneur.com/business-news/klarna-ceo-reverses-course-by-hiring-more-humans-not-ai/491396 ; CX Today, 12.05.2025 — https://www.cxtoday.com/contact-center/klarna-grapples-with-ai-led-customer-service-pivots-to-an-uber-type-of-setup/ ; TechCrunch, 04.06.2025 — https://techcrunch.com/2025/06/04/klarna-ceo-says-company-will-use-humans-to-offer-vip-customer-service
 - Carl Benedikt Frey, Michael Osborne, «The Future of Employment», 2013; Melanie Arntz, Terry Gregory, Ulrich Zierahn, «The Risk of Automation for Jobs in OECD Countries», OECD Working Paper № 189, 2016 — https://www.oecd.org/en/publications/the-risk-of-automation-for-jobs-in-oecd-countries_5jlz9h56dvq7-en
-- Bloomberg, «IBM to Pause Hiring for Jobs That AI Could Do», 01.05.2023 — https://www.bloomberg.com/news/articles/2023-05-01/ibm-to-pause-hiring-for-back-office-jobs-that-ai-could-kill ; Fortune — https://fortune.com/2023/05/01/ibm-ceo-ai-artificial-intelligence-back-office-jobs-pause-hiring/
 - Erik Brynjolfsson, Bharat Chandar, Ruyu Chen, «Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence», Stanford Digital Economy Lab, обновление 12.08.2026 — https://digitaleconomy.stanford.edu/news/canariesaug26/
 - Moffatt v. Air Canada, Civil Resolution Tribunal (Британская Колумбия), 14.02.2024: American Bar Association — https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/ ; CBC — https://www.cbc.ca/amp/1.7116416
