@@ -235,7 +235,7 @@ input[type=range]{width:100%;margin:16px 0 4px;accent-color:var(--ink);height:28
 .llist{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
 .lrow{width:100%;display:grid;grid-template-columns:36px 1fr auto;gap:12px;align-items:center;text-align:left;background:#fff;border:1.5px solid #e3e5ec;border-radius:14px;padding:12px 14px;font:inherit;color:var(--ink);cursor:pointer;min-height:56px}
 .lrow[aria-current="true"]{border-color:var(--yellow);box-shadow:0 0 0 2px var(--yellow) inset}
-.ln{width:32px;height:32px;border-radius:10px;background:var(--yellow);display:grid;place-items:center;font-weight:800}
+.ln{width:32px;height:32px;border-radius:10px;background:var(--yellow);display:grid;place-items:center;font-weight:800;font-size:12px}
 .lt{font-weight:600;line-height:1.3}
 .ls{font-size:13px;color:var(--muted)}
 .full{margin-top:22px;background:var(--navy);color:#fff;border-radius:20px;padding:22px}
@@ -323,7 +323,7 @@ footer a{color:#fff}
    "description": "25 лет в строительном бизнесе. С 2012 года работает над чистой прибылью компаний и заводов. Ментор ICF EBRD, финансист для малого и среднего бизнеса, антикризисный менеджер.",
    "sameAs": ["https://www.instagram.com/helen.dars.group/", "https://www.tiktok.com/@helen.dars", "https://t.me/Helen_Dars"]
   },
-  {"@type": "VideoObject", "name": "Видео 1 о курсе «Внешний директор по развитию»: двадцать советов — кто такой внешний директор", "description": "Видео 1 о курсе «Внешний директор по развитию» Елены Дарс: двадцать советов — кто такой внешний директор по развитию.", "thumbnailUrl": "https://helendars.kz/video/urok1.jpg", "contentUrl": "https://helendars.kz/video/urok1.mp4", "uploadDate": "2027-01-01", "duration": "PT1M9S", "inLanguage": "ru"},
+  {"@type": "VideoObject", "name": "Почему 20 советов ChatGPT не дают результата — видео о курсе «Внешний директор по развитию»", "description": "Видео о курсе «Внешний директор по развитию» Елены Дарс: почему 20 советов ChatGPT не дают результата и кто доводит дело до денег владельца.", "thumbnailUrl": "https://helendars.kz/video/urok1.jpg", "contentUrl": "https://helendars.kz/video/urok1.mp4", "uploadDate": "2027-01-01", "duration": "PT1M9S", "inLanguage": "ru"},
   {
    "@type": "FAQPage",
    "mainEntity": [
@@ -381,16 +381,16 @@ if (window.META_PIXEL) {
 <p class="sub">О чём курс и что вас ждёт — в коротких видео прямо здесь, на странице. Это не уроки: 30 уроков по 10–15 минут — в самом курсе.</p>
 <div class="player">
 <video id="lplayer" controls playsinline preload="none" hidden></video>
-<div class="pholder" id="pholder"><span class="lword" id="pword">Видео 1</span><span class="psoon">Видео скоро появится</span></div>
+<div class="pholder" id="pholder"><span class="lword" id="pword">Скоро</span><span class="psoon">Видео скоро появится</span></div>
 </div>
-<p class="pnow" id="pnow">Видео 1 · Двадцать советов: кто такой внешний директор по развитию</p>
+<p class="pnow" id="pnow">Почему 20 советов ChatGPT не дают результата</p>
 <ol class="llist">
-<li><button type="button" class="lrow" data-i="0"><span class="ln">1</span><span class="lt">Двадцать советов: кто такой внешний директор по развитию</span><span class="ls">скоро</span></button></li>
-<li><button type="button" class="lrow" data-i="1"><span class="ln">2</span><span class="lt">Вам 40 или 50? Ваш опыт теперь стоит денег</span><span class="ls">скоро</span></button></li>
-<li><button type="button" class="lrow" data-i="2"><span class="ln">3</span><span class="lt">Один лист: что сказать на первой встрече</span><span class="ls">скоро</span></button></li>
-<li><button type="button" class="lrow" data-i="3"><span class="ln">4</span><span class="lt">Почему владелец платит каждый месяц</span><span class="ls">скоро</span></button></li>
-<li><button type="button" class="lrow" data-i="4"><span class="ln">5</span><span class="lt">Как найти клиентов, не продавая себя</span><span class="ls">скоро</span></button></li>
-<li><button type="button" class="lrow" data-i="5"><span class="ln">6</span><span class="lt">ИИ есть и у владельца. Зачем ему вы?</span><span class="ls">скоро</span></button></li>
+<li><button type="button" class="lrow" data-i="0"><span class="ln" aria-hidden="true">▶</span><span class="lt">Почему 20 советов ChatGPT не дают результата</span><span class="ls">скоро</span></button></li>
+<li><button type="button" class="lrow" data-i="1"><span class="ln" aria-hidden="true">▶</span><span class="lt">Вам 40 или 50? Ваш опыт теперь стоит денег</span><span class="ls">скоро</span></button></li>
+<li><button type="button" class="lrow" data-i="2"><span class="ln" aria-hidden="true">▶</span><span class="lt">Один лист: что сказать на первой встрече</span><span class="ls">скоро</span></button></li>
+<li><button type="button" class="lrow" data-i="3"><span class="ln" aria-hidden="true">▶</span><span class="lt">Почему владелец платит каждый месяц</span><span class="ls">скоро</span></button></li>
+<li><button type="button" class="lrow" data-i="4"><span class="ln" aria-hidden="true">▶</span><span class="lt">Как найти клиентов, не продавая себя</span><span class="ls">скоро</span></button></li>
+<li><button type="button" class="lrow" data-i="5"><span class="ln" aria-hidden="true">▶</span><span class="lt">ИИ есть и у владельца. Зачем ему вы?</span><span class="ls">скоро</span></button></li>
 </ol>
 <div class="full">
 <h3>В полном курсе</h3>
@@ -718,8 +718,8 @@ if (window.META_PIXEL) {
   const rowsL = document.querySelectorAll(".lrow");
   const pick = (i, play) => {
     rowsL.forEach(r => r.setAttribute("aria-current", +r.dataset.i === i ? "true" : "false"));
-    document.getElementById("pnow").textContent = "Видео " + (i + 1) + " · " + rowsL[i].querySelector(".lt").textContent;
-    document.getElementById("pword").textContent = "Видео " + (i + 1);
+    document.getElementById("pnow").textContent = rowsL[i].querySelector(".lt").textContent;
+    document.getElementById("pword").textContent = "Скоро";
     const src = LESSONS[i].src;
     if (src) { lp.hidden = false; ph.hidden = true; if (lp.getAttribute("src") !== src) { lp.poster = LESSONS[i].poster || ""; lp.src = src; } if (play) lp.play().catch(() => {}); }
     else { lp.pause(); lp.hidden = true; ph.hidden = false; }
