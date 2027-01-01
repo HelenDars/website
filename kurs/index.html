@@ -323,6 +323,7 @@ footer a{color:#fff}
    "description": "25 лет в строительном бизнесе. С 2012 года работает над чистой прибылью компаний и заводов. Ментор ICF EBRD, финансист для малого и среднего бизнеса, антикризисный менеджер.",
    "sameAs": ["https://www.instagram.com/helen.dars.group/", "https://www.tiktok.com/@helen.dars", "https://t.me/Helen_Dars"]
   },
+  {"@type": "VideoObject", "name": "Ознакомительное видео 1. Двадцать советов: кто такой внешний директор по развитию", "description": "Ознакомительное видео 1 к курсу «Внешний директор по развитию» Елены Дарс: двадцать советов — кто такой внешний директор по развитию.", "thumbnailUrl": "https://helendars.kz/video/urok1.jpg", "contentUrl": "https://helendars.kz/video/urok1.mp4", "uploadDate": "2027-01-01", "duration": "PT1M9S", "inLanguage": "ru"},
   {
    "@type": "FAQPage",
    "mainEntity": [
@@ -374,7 +375,7 @@ if (window.META_PIXEL) {
 </section>
 
 <!-- 1b. Уроки: плеер 16:9 в блоке страницы -->
-<section class="light lessons" id="lessons" hidden>
+<section class="light lessons" id="lessons">
 <div class="w">
 <h2>Ознакомительные видео</h2>
 <p class="sub">Короткие видео о профессии — прямо здесь, на странице. Это знакомство, а не сам курс: в курсе 30 уроков по 10–15 минут.</p>
@@ -710,12 +711,8 @@ if (window.META_PIXEL) {
 
   // lessons: inline 16:9 player; set src when a lesson video is ready
   const LESSONS = [
-    {src: "/video/urok1.mp4", poster: "/video/urok1.jpg", dur: "1:12"},
-    {src: ""},
-    {src: "/video/urok3.mp4", poster: "/video/urok3.jpg", dur: "0:58"},
-    {src: "/video/urok4.mp4", poster: "/video/urok4.jpg", dur: "0:51"},
-    {src: ""},
-    {src: ""}
+    {src: "/video/urok1.mp4", poster: "/video/urok1.jpg", dur: "1:09"},
+    {src: ""}, {src: ""}, {src: ""}, {src: ""}, {src: ""}
   ];
   const lp = document.getElementById("lplayer"), ph = document.getElementById("pholder");
   const rowsL = document.querySelectorAll(".lrow");
