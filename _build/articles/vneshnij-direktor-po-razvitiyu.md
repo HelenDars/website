@@ -22,7 +22,7 @@ keywords:
 
 Официально у собственника есть всё: интернет, ИИ, курсы, знакомые консультанты. На самом деле советы не превращаются в деньги сами. Их кто-то должен внедрить, проверить и поправить, а у владельца на это нет ни часа.
 
-Это не особенность малого бизнеса. В McKinsey давно повторяют цифру: около 70 % программ изменений в компаниях не достигают своих целей. Главные причины — сопротивление сотрудников и слабая поддержка руководства. Большие корпорации с отделами стратегии спотыкаются на том же, на чём спотыкается владелец кафе: план есть, а довести некому.
+Это не особенность малого бизнеса. Большие корпорации с отделами стратегии спотыкаются на том же, на чём спотыкается владелец кафе: план есть, а довести некому.
 
 Информации хватает. Не хватает того, кто доведёт.
 
@@ -85,5 +85,4 @@ keywords:
 
 ---
 Источники:
-- McKinsey & Company, «Changing change management», 2015 — https://www.mckinsey.com/featured-insights/leadership/changing-change-management
 - Дэйв Брейлсфорд и «сумма маленьких улучшений» (aggregation of marginal gains) — https://en.wikipedia.org/wiki/Dave_Brailsford ; Cycling Weekly, «Race winners or 'a load of rubbish'? Six of Dave Brailsford's best marginal gains» — https://www.cyclingweekly.com/news/race-winners-or-a-load-of-rubbish-six-of-dave-brailsfords-best-marginal-gains ; Al Jazeera, «Wiggins rides into history books», 23.07.2012 — https://www.aljazeera.com/amp/sports/2012/7/23/wiggins-rides-into-history-books
