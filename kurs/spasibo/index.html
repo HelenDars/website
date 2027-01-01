@@ -20,7 +20,9 @@ a.back{display:inline-block;margin-top:18px;color:rgba(255,255,255,.6);font-size
 // Meta Pixel: the same ID as on /kurs/; empty = pixel off
 window.META_PIXEL = "";
 // Payment service redirects here after payment: /kurs/spasibo/?t=sam|kurator|lichno&v=<amount>
-const TIERS = {sam: ["Базовый", 80900], kurator: ["С группой и проверкой", 173900], lichno: ["Малая группа с Еленой", 520900]};
+// presale prices until 20.01.2027 inclusive (Almaty), then full prices — same as /kurs/
+const PRESALE = Date.now() < Date.parse("2027-01-21T00:00:00+05:00");
+const TIERS = {sam: ["Базовый", PRESALE ? 56900 : 80900], kurator: ["С группой и проверкой", PRESALE ? 121900 : 173900], lichno: ["Малая группа с Еленой", PRESALE ? 364900 : 520900]};
 const q = new URLSearchParams(location.search), tier = TIERS[q.get("t")] || null;
 const value = +q.get("v") || (tier ? tier[1] : 0);
 if (window.META_PIXEL) {
