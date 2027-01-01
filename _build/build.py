@@ -158,7 +158,7 @@ def contact_section(page_name, sec_id="zayavka"):
 
 
 def footer():
-    links = [(f"/{s['slug']}/", s["nav"]) for s in SERVICES] + [("/keisy/", "Кейсы"), ("/kurs/", "Курс «Внешний директор по развитию»"), ("/stati/", "Статьи"), ("/#faq", "Вопросы и ответы"), ("/#contact", "Контакты")]
+    links = [(f"/{s['slug']}/", s["nav"]) for s in SERVICES] + [("/keisy/", "Кейсы"), ("/kurs/", "Курс «Внешний директор по развитию»"), ("/ii-integrator/", "Курс «ИИ-интегратор»"), ("/stati/", "Статьи"), ("/#faq", "Вопросы и ответы"), ("/#contact", "Контакты")]
     fl = "\n".join(f'<a href="{h}">{t}</a>' for h, t in links)
     return f"""<footer>
 <div class="wrap">
@@ -502,8 +502,9 @@ def main():
     if arts:
         paths.append(build_articles_index(arts))
         paths += [build_article(a) for a in arts]
-    if os.path.exists(os.path.join(ROOT, "kurs", "index.html")):
-        paths.append("/kurs/")
+    for course in ("kurs", "ii-integrator"):
+        if os.path.exists(os.path.join(ROOT, course, "index.html")):
+            paths.append(f"/{course}/")
     write_sitemap(paths)
     update_index()
     print("pages:", len(paths) + 1)
